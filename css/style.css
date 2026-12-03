@@ -565,3 +565,17 @@ body[data-current-lang="en"] [data-lang]:not([data-lang="en"]),
 body[data-current-lang="pt"] [data-lang]:not([data-lang="pt"]) {
     display: none !important;
 }
+
+#squad img {
+  display: block;
+  width: 100%;
+  max-width: 420px; /* PC에서 너무 커지지 않게 최대 너비 제한 */
+  height: auto;     /* 원본 비율 유지 */
+  margin: 10px 0 14px;
+  border-radius: 6px;
+}
+
+/* 여러 장(예: 스칼렛 캡처 4장)이 나란히 있을 때 조금 더 컴팩트하게 */
+#squad .guide-card img + img {
+  margin-top: 8px;
+}
