@@ -133,12 +133,12 @@ def check_target_warzones():
 
 # --- 메인 실행 영역 ---
 if __name__ == "__main__":
-    # print("=== [1] 연맹 검색 테스트 ===")
+    # print("=== [1]  검색 테스트 ===")
     # alliances = search_alliance_pretty("OrcA")
     
     # if alliances:
     #     sample_alliance_id = alliances[0].get("allianceId")
-    #     print(f"\n=== [2] 연맹 프로필 상세 조회 테스트 (ID: {sample_alliance_id}) ===")
+    #     print(f"\n=== [2]  프로필 상세 조회 테스트 (ID: {sample_alliance_id}) ===")
     #     get_alliance_profile_pretty(sample_alliance_id)
 
     print("\n=== [3] 8개 지정 서버 상태 및 마지막 스캔 시점 확인 (GET /warzones) ===")

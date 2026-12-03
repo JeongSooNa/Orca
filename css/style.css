@@ -30,9 +30,12 @@ body {
 
 /* 헤더 스타일 */
 .app-header {
+    position: relative;
     text-align: center;
     margin-bottom: 24px;
+    padding-top: 4px;
 }
+
 
 .app-header h1 {
     color: var(--primary-color);
@@ -191,6 +194,18 @@ body {
         flex: 1 1 calc(50% - 8px);
         min-width: auto;
     }
+
+    .app-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .lang-switcher {
+        position: static;
+        align-self: flex-end;
+        margin-bottom: 8px;
+    }
 }
 
 /* 전속무기 계산기 스타일 */
@@ -334,7 +349,8 @@ body {
     text-align: center;
 }
 
-.tool-controls button, .palette-controls button {
+.tool-controls button,
+.palette-controls button {
     padding: 8px 14px;
     font-size: 0.9rem;
     border-radius: 6px;
@@ -346,7 +362,8 @@ body {
     transition: background 0.2s;
 }
 
-.tool-controls button:hover, .palette-controls button:hover {
+.tool-controls button:hover,
+.palette-controls button:hover {
     background-color: var(--primary-hover);
 }
 
@@ -382,7 +399,8 @@ body {
     margin-bottom: 8px;
 }
 
-.palette-controls input, .palette-controls select {
+.palette-controls input,
+.palette-controls select {
     padding: 6px 10px;
     font-size: 0.9rem;
     border-radius: 6px;
@@ -405,7 +423,7 @@ body {
     font-weight: 600;
     cursor: grab;
     user-select: none;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
     display: inline-flex;
     align-items: center;
     gap: 6px;
@@ -418,7 +436,7 @@ body {
 /* 맵 뷰어 크기 */
 .map-container-large {
     width: 100%;
-    height: 650px; 
+    height: 650px;
     background-color: #2b3e50;
     border-radius: 8px;
     overflow: auto;
@@ -465,12 +483,14 @@ body {
     font-weight: bold;
     color: #333;
     cursor: pointer;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
     overflow: hidden;
     z-index: 10;
 }
+
 .placed-object.memo-object {
-    height: 20px !important; /* 세로 1칸 고정 */
+    height: 20px !important;
+    /* 세로 1칸 고정 */
     width: auto !important;
     min-width: 40px;
     padding: 0 6px;
@@ -482,7 +502,10 @@ body {
 
 .placed-object .delete-overlay {
     position: absolute;
-    top: 0; left: 0; width: 100%; height: 100%;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
     background: rgba(231, 76, 60, 0.85);
     color: white;
     display: flex;
@@ -496,6 +519,7 @@ body {
 .placed-object:hover .delete-overlay {
     opacity: 0.8;
 }
+
 /* 드래그 미리보기 하이라이트 스타일 */
 .tile.drag-over-valid {
     background-color: rgba(46, 204, 113, 0.6) !important;
@@ -507,10 +531,37 @@ body {
     border: 1px dashed #c0392b !important;
 }
 
-#nigaero-wrap{
+#nigaero-wrap {
     position: relative;
 }
 
-#nigaero{
+#nigaero {
     position: fixed;
+}
+
+/* 우측 상단 번역 드롭다운 */
+.lang-switcher {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 20;
+}
+
+.lang-select {
+    padding: 7px 12px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-color);
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 119, 190, 0.08);
+}
+
+/* 선택되지 않은 data-lang 요소 숨김 (data-lang 없는 항목은 그대로 표시) */
+body[data-current-lang="ko"] [data-lang]:not([data-lang="ko"]),
+body[data-current-lang="en"] [data-lang]:not([data-lang="en"]),
+body[data-current-lang="pt"] [data-lang]:not([data-lang="pt"]) {
+    display: none !important;
 }

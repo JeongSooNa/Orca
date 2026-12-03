@@ -12,68 +12,449 @@
   <div class="container">
     <!-- 헤더 영역 -->
     <header class="app-header">
+      <div class="lang-switcher">
+        <select id="lang-select" class="lang-select" aria-label="Language">
+          <option value="ko">🇰🇷 한국어</option>
+          <option value="en">🇺🇸 English</option>
+          <option value="pt">🇧🇷 Português</option>
+        </select>
+      </div>
       <h1>🐬 Orca</h1>
       <p>Beyond the Waves</p>
     </header>
 
     <!-- 상단 네비게이션 바 (탭 선택) -->
     <nav class="app-nav">
-      <button class="nav-btn active" data-target="intro">연맹 소개</button>
-      <button class="nav-btn" data-target="hero-exp">영웅 경험치 소모량</button>
-      <button class="nav-btn" data-target="honorable-campaign">영광의 원정 투력</button>
-      <button class="nav-btn" data-target="calc-2">드론부품 소모량</button>
-      <button class="nav-btn" data-target="calc-3">전속무기</button>
-      <button class="nav-btn" data-target="calc-4">10T 연구 계산기</button>
-      <button class="nav-btn" data-target="calc-5">가속 계산기</button>
-      <button class="nav-btn" data-target="calc-6">오버로드</button>
-      <button class="nav-btn" data-target="combat-guide">서버전</button>
-      <button class="nav-btn" data-target="battle-tool">공성 배치 툴</button>
-      <button class="nav-btn" data-target="calc-7">시즌1 미리보기</button>
-      <button class="nav-btn" data-target="calc-8">시즌2 미리보기</button>
-      <button class="nav-btn" data-target="squad">추천 영웅배치</button>
-      <button class="nav-btn" data-target="ddu">뚜까맞개론</button>
+      <button class="nav-btn active" data-target="intro">
+        <!-- 언어 변경 예시 -->
+        <span data-lang="ko">연맹 소개</span>
+        <span data-lang="en">Alliance Info</span>
+        <span data-lang="pt">Sobre a Aliança</span>
+      </button>
+      <button class="nav-btn" data-target="hero-exp">
+        <span data-lang="ko">영웅 경험치 소모량</span>
+        <span data-lang="en">Hero EXP Cost</span>
+        <span data-lang="pt">Custo de EXP de Herói</span>
+      </button>
+      <button class="nav-btn" data-target="honorable-campaign">
+        <span data-lang="ko">영광의 원정 투력</span>
+        <span data-lang="en">Honorable Campaign Power</span>
+        <span data-lang="pt">Poder da Campanha Honrosa</span>
+      </button>
+      <button class="nav-btn" data-target="calc-2">
+        <span data-lang="ko">드론부품 소모량</span>
+        <span data-lang="en">Drone Parts Cost</span>
+        <span data-lang="pt">Custo de Peças de Drone</span>
+      </button>
+      <button class="nav-btn" data-target="calc-3">
+        <span data-lang="ko">전속무기</span>
+        <span data-lang="en">Exclusive Weapon</span>
+        <span data-lang="pt">Arma Exclusiva</span>
+      </button>
+      <button class="nav-btn" data-target="calc-6">
+        <span data-lang="ko">오버로드</span>
+        <span data-lang="en">Overlord</span>
+        <span data-lang="pt">Overlord</span>
+      </button>
+      <button class="nav-btn" data-target="combat-guide">
+        <span data-lang="ko">서버전</span>
+        <span data-lang="en">Capitol War (SvS)</span>
+        <span data-lang="pt">Guerra do Capitólio (SvS)</span>
+      </button>
+      <button class="nav-btn" data-target="battle-tool">
+        <span data-lang="ko">공성 배치 툴</span>
+        <span data-lang="en">Siege Layout Tool</span>
+        <span data-lang="pt">Ferramenta de Cerco</span>
+      </button>
+      <button class="nav-btn" data-target="squad">
+        <span data-lang="ko">추천 영웅배치</span>
+        <span data-lang="en">Recommended Squads</span>
+        <span data-lang="pt">Esquadrões Recomendados</span>
+      </button>
+      <button class="nav-btn" data-target="ddu">
+        <span data-lang="ko">뚜까맞개론</span>
+        <span data-lang="en">Combat & Survival Tips</span>
+        <span data-lang="pt">Dicas de Combate</span>
+      </button>
     </nav>
 
     <!-- 메인 콘텐츠 영역 (탭에 따라 변경) -->
     <main class="app-main">
       <!-- 연맹 소개 (기본 메인 화면) -->
       <section id="intro" class="tab-content active">
-        <h2>🌊 연맹 소개</h2>
+        <h2>
+          <span data-lang="ko">🌊 연맹 소개</span>
+          <span data-lang="en">🌊 Alliance Info</span>
+          <span data-lang="pt">🌊 Sobre a Aliança</span>
+        </h2>
         <div class="empty-box">
-          Orca 연맹원들을 위한 자료 페이지 입니다.<br>
-          [동맹목록]<br>
-          #2150 IOS<br>
-          #2152 서버 동맹<br>
-          #2153 OvPG<br>
-          #2154 XR3X<br>
-          #2155 Pl4Y<br>
-          #2157 Dom6<br>
-          #2158 XdoX<br>
-          #2160 FAE<br>
-          #2161 HROL<br>
-          #2162 RYGD RAV3
+          <span data-lang="ko">
+            안녕하세요, 2149서버 OrCa입니다.<br>
+            OrCa는 모든 연맹원이 서로 존중하며 편하게 오래 함께 게임할 수 있는 환경을 지향합니다.<br>
+            연맹 규칙을 확인하시고 함께 지켜주시기 바랍니다.
+          </span>
+          <span data-lang="en">
+            Hello, we are OrCa from Server 2149.<br>
+            OrCa aims to build a respectful, comfortable environment where members can enjoy the game together for a
+            long time.<br>
+            Please read the alliance rules and follow them together.
+          </span>
+          <span data-lang="pt">
+            Olá, somos a OrCa do Servidor 2149.<br>
+            A OrCa busca criar um ambiente respeitoso e acolhedor para jogarmos juntos por muito tempo.<br>
+            Confira as regras da aliança e vamos cumpri-las juntos.
+          </span>
+        </div>
+        <br>
+        <h2>
+          <span data-lang="ko">📜 연맹 규칙</span>
+          <span data-lang="en">📜 Alliance Rules</span>
+          <span data-lang="pt">📜 Regras da Aliança</span>
+        </h2>
+        <div class="empty-box" style="text-align: left;">
+          <strong>
+            <span data-lang="ko">1. 상호 존중과 기본 예의</span>
+            <span data-lang="en">1. Mutual Respect & Basic Etiquette</span>
+            <span data-lang="pt">1. Respeito Mútuo e Etiqueta Básica</span>
+          </strong><br>
+          <span data-lang="ko">
+            OrCa의 모든 연맹원은 서로를 존중하며, 21세기를 살아가는 성숙한 시민으로서 기본적인 상식과 예의를 갖춰주시기 바랍니다.<br>
+            이는 연맹 내부뿐 아니라 다른 연맹과의 소통을 포함한 게임 내 모든 활동에도 적용됩니다.<br>
+            인종차별, 국적·지역 비하, 인신공격, 모욕, 욕설, 괴롭힘 등 타인에게 상처를 주거나 존엄성을 훼손하는 행위는 금지합니다.<br>
+            이 밖에도 서로의 문화와 생각의 차이를 존중하고, 함께 게임하는 사람들을 배려해 주시기 바랍니다.
+          </span>
+          <span data-lang="en">
+            All OrCa members must respect one another and show basic common sense and courtesy as mature players.<br>
+            This applies to all in-game activities, including interactions with other alliances as well as within our
+            own.<br>
+            Racism, national or regional slurs, personal attacks, insults, profanity, harassment, or any behavior that
+            hurts others or damages their dignity is prohibited.<br>
+            Please respect differences in culture and opinion, and be considerate of everyone playing with us.
+          </span>
+          <span data-lang="pt">
+            Todos os membros da OrCa devem respeitar uns aos outros e manter o bom senso e a cortesia.<br>
+            Isso se aplica a todas as atividades no jogo, tanto dentro da aliança quanto na comunicação com outras
+            alianças.<br>
+            Racismo, ofensas de nacionalidade ou região, ataques pessoais, insultos, palavrões, assédio ou qualquer
+            atitude que fira a dignidade alheia são proibidos.<br>
+            Respeitem as diferenças culturais e de opinião e tenham consideração por quem joga conosco.
+          </span>
+          <br><br>
+          <strong>
+            <span data-lang="ko">2. 투기장</span>
+            <span data-lang="en">2. Arena</span>
+            <span data-lang="pt">2. Arena</span>
+          </strong><br>
+          <span data-lang="ko">
+            폭풍투기장에서는 [OrCa] 연맹원 공격을 금지합니다.<br>
+            3대3 투기장은 상대가 무작위로 매칭되므로, 연맹원과 매칭되어 전투가 진행된 경우는 규칙 위반에서 제외합니다.<br>
+            폭풍투기장 규칙을 반복해서 위반하면 추방할 수 있습니다.
+          </span>
+          <span data-lang="en">
+            Attacking [OrCa] members in Storm Arena is prohibited.<br>
+            Since 3v3 Arena matches opponents randomly, fighting a fellow member there is not a rule violation.<br>
+            Repeated violations of Storm Arena rules may result in removal from the alliance.
+          </span>
+          <span data-lang="pt">
+            É proibido atacar membros da [OrCa] na Arena da Tempestade.<br>
+            Como a Arena 3v3 faz pareamento aleatório, enfrentar um companheiro de aliança lá não é infração.<br>
+            Infrações repetidas às regras da Arena da Tempestade podem resultar em expulsão.
+          </span>
+          <br><br>
+          <strong>
+            <span data-lang="ko">3. 연맹 대결 및 기본 활동</span>
+            <span data-lang="en">3. Alliance Duel & Basic Activity</span>
+            <span data-lang="pt">3. Duelo da Aliança e Atividade Básica</span>
+          </strong><br>
+          <span data-lang="ko">
+            연맹 대결 최소 점수는 매일 720만 점입니다.<br>
+            R5 또는 R4가 집중일을 공지하면, 해당일에는 가용한 자원을 적극적으로 사용하여 연맹 대결 승리를 위해 함께 힘써주시기 바랍니다.<br>
+            사전 연락 없이 24시간 이상 미접속한 경우 추방할 수 있습니다.<br>
+            기차장 티켓 3장을 반드시 제출해야 합니다.
+          </span>
+          <span data-lang="en">
+            The minimum daily score for Alliance Duel is 7.2M points.<br>
+            When R5 or R4 announces a focus day, please actively use available resources that day to help win the
+            Alliance Duel.<br>
+            Being offline for 24+ hours without prior notice may result in removal.<br>
+            You must submit 3 Conductor tickets.
+          </span>
+          <span data-lang="pt">
+            A pontuação mínima diária no Duelo da Aliança é de 7,2 milhões.<br>
+            Quando R5 ou R4 anunciarem um dia de foco, usem os recursos disponíveis para ajudar a vencer o Duelo.<br>
+            Ficar offline por mais de 24 horas sem aviso prévio pode resultar em expulsão.<br>
+            É obrigatório enviar 3 bilhetes de Condutor.
+          </span>
+          <br><br>
+          <strong>
+            <span data-lang="ko">4. 동맹 및 서버 협정</span>
+            <span data-lang="en">4. Alliances & Server Agreements</span>
+            <span data-lang="pt">4. Alianças e Acordos do Servidor</span>
+          </strong><br>
+          <span data-lang="ko">
+            서버 NAP(불가침 협정)과 OrCa의 동맹에 적용되는 협정을 준수해야 합니다.<br>
+            동맹은 연맹 소개란에서 확인할 수 있습니다.<br>
+            동맹 연맹원의 열차와 기지 공격은 기본적으로 금지합니다.<br>
+            동맹 연맹원의 화물 공격은 권장하지 않습니다. 특히 특정 인물의 화물을 반복해서 공격하는 행위는 자제해 주세요.<br>
+            연맹 대결에서 동맹 간 상호 기지 공격이 합의된 경우, R5 또는 R4의 사전 공지에 따라 공격할 수 있습니다.<br>
+            서버 NAP을 반복해서 위반하면 경고 후 추방할 수 있습니다.
+          </span>
+          <span data-lang="en">
+            You must follow the server NAP (Non-Aggression Pact) and agreements with OrCa's allies.<br>
+            Allied alliances can be checked in the alliance info section.<br>
+            Attacking allied members' trains and bases is prohibited by default.<br>
+            Attacking allied members' trucks/cargo is not recommended—please refrain especially from repeatedly hitting
+            the same person's cargo.<br>
+            If mutual base hits between allies are agreed upon during Alliance Duel, attacks may proceed only after
+            advance notice from R5 or R4.<br>
+            Repeatedly breaking server NAP may result in a warning followed by removal.
+          </span>
+          <span data-lang="pt">
+            Devem ser cumpridos o NAP (Pacto de Não Agressão) do servidor e os acordos com as alianças aliadas da
+            OrCa.<br>
+            As alianças aliadas podem ser vistas na descrição da aliança.<br>
+            Atacar trens e bases de membros aliados é proibido por padrão.<br>
+            Atacar cargas/caminhões de aliados não é recomendado — evite especialmente atacar repetidamente a mesma
+            pessoa.<br>
+            Se houver acordo mútuo de ataque a bases entre aliados no Duelo, só ataque após aviso prévio de R5 ou
+            R4.<br>
+            Violar repetidamente o NAP do servidor pode gerar advertência e expulsão.
+          </span>
+          <br><br>
+          <strong>
+            <span data-lang="ko">5. 좀비공성전</span>
+            <span data-lang="en">5. Zombie Siege</span>
+            <span data-lang="pt">5. Cerco Zumbi</span>
+          </strong><br>
+          <span data-lang="ko">
+            진행 시간은 서버시간 오전 10시, 한국시간 밤 9시입니다.<br>
+            진행 중에는 집결을 금지합니다.<br>
+            진행 중에는 보물 및 드론의 채집과 공유를 금지합니다.
+          </span>
+          <span data-lang="en">
+            Starts at 10:00 Server Time (21:00 KST).<br>
+            Starting rallies is prohibited during the event.<br>
+            Digging or sharing treasures and drones is prohibited during the event.
+          </span>
+          <span data-lang="pt">
+            O horário é 10:00 no horário do servidor (21:00 KST).<br>
+            É proibido iniciar agrupamentos (rallies) durante o evento.<br>
+            É proibido coletar ou compartilhar tesouros e drones durante o evento.
+          </span>
+          <br><br>
+          <strong>
+            <span data-lang="ko">6. 군사훈련(MG)</span>
+            <span data-lang="en">6. Marshal's Guard (MG)</span>
+            <span data-lang="pt">6. Guarda do Marechal (MG)</span>
+          </strong><br>
+          <span data-lang="ko">
+            진행 시간은 서버시간 오전 11시, 한국시간 밤 10시입니다.<br>
+            진행 중에는 마셜 집결 외 다른 집결을 금지합니다.<br>
+            진행 중에는 보물 및 드론의 채집과 공유를 금지합니다.
+          </span>
+          <span data-lang="en">
+            Starts at 11:00 Server Time (22:00 KST).<br>
+            Rallies other than Marshal rallies are prohibited during the event.<br>
+            Digging or sharing treasures and drones is prohibited during the event.
+          </span>
+          <span data-lang="pt">
+            O horário é 11:00 no horário do servidor (22:00 KST).<br>
+            Apenas agrupamentos do Marechal são permitidos durante o evento.<br>
+            É proibido coletar ou compartilhar tesouros e drones durante o evento.
+          </span>
+          <br><br>
+          <strong>
+            <span data-lang="ko">7. 사막전</span>
+            <span data-lang="en">7. Desert Storm</span>
+            <span data-lang="pt">7. Tempestade no Deserto</span>
+          </strong><br>
+          <span data-lang="ko">
+            사막전 참여 인원은 인게임 투표를 통해 선정합니다.<br>
+            사막전 전투가 진행되는 동안 보물 및 드론의 채집과 공유를 금지합니다.
+          </span>
+          <span data-lang="en">
+            Participants for Desert Storm are selected via in-game voting.<br>
+            Digging or sharing treasures and drones is prohibited while Desert Storm battles are underway.
+          </span>
+          <span data-lang="pt">
+            Os participantes da Tempestade no Deserto são escolhidos por votação no jogo.<br>
+            É proibido coletar ou compartilhar tesouros e drones enquanto a batalha estiver acontecendo.
+          </span>
+          <br><br>
+          <strong>
+            <span data-lang="ko">8. 서버 이벤트</span>
+            <span data-lang="en">8. Server Events</span>
+            <span data-lang="pt">8. Eventos do Servidor</span>
+          </strong><br>
+          <span data-lang="ko">
+            서버전, 운철전 등 서버 이벤트 참가를 강력히 권고합니다.<br>
+            서버 이벤트에 반복적으로 불참하는 경우 추방할 수 있습니다.
+          </span>
+          <span data-lang="en">
+            Participation in server events such as Capitol War (SvS) and Meteorite Iron War is strongly encouraged.<br>
+            Repeated absence from server events may result in removal.
+          </span>
+          <span data-lang="pt">
+            A participação em eventos do servidor, como Guerra do Capitólio (SvS) e Guerra do Meteorito, é fortemente
+            recomendada.<br>
+            Ausências repetidas em eventos do servidor podem resultar em expulsão.
+          </span>
+          <br><br>
+          <strong>
+            <span data-lang="ko">9. 버스터데이 및 보스 집결</span>
+            <span data-lang="en">9. Enemy Buster Day & Boss Rallies</span>
+            <span data-lang="pt">9. Dia do Extermínio e Agrupamentos de Chefes</span>
+          </strong><br>
+          <span data-lang="ko">
+            버스터데이에는 전투에 참여하는 경우를 제외하고 보호막을 사용해야 합니다.<br>
+            자원과 전력 낭비를 방지하기 위해 처치할 수 있는 보스에 한해 집결을 생성합니다.
+          </span>
+          <span data-lang="en">
+            On Enemy Buster Day, you must keep a shield active unless you are actively participating in combat.<br>
+            To prevent wasting stamina and troops, only start rallies on bosses you can defeat.
+          </span>
+          <span data-lang="pt">
+            No Dia do Extermínio (Enemy Buster), mantenha o escudo ativo, exceto se estiver participando ativamente dos
+            combates.<br>
+            Para evitar desperdício de recursos e tropas, crie agrupamentos apenas contra chefes que você consegue
+            derrotar.
+          </span>
+          <br><br>
+          <strong>
+            <span data-lang="ko">10. 규칙 위반 시 조치</span>
+            <span data-lang="en">10. Rule Violation Penalties</span>
+            <span data-lang="pt">10. Medidas em Caso de Violação</span>
+          </strong><br>
+          <span data-lang="ko">
+            1차 위반 시 경고하고 해당 규칙을 다시 안내합니다.<br>
+            2차 위반 시 이벤트나 콘텐츠 참여를 제한하거나 가벼운 페널티를 부과할 수 있습니다.<br>
+            3차 위반 시 상황에 따라 추방할 수 있으며, 재가입을 제한할 수 있습니다.<br>
+            규칙 적용과 예외는 R5 및 담당 R4가 사안에 따라 판단합니다.<br>
+            고의적이거나 악의적인 위반은 사안에 따라 단계 없이 즉시 추방할 수 있습니다.
+          </span>
+          <span data-lang="en">
+            1st offense: A warning and reminder of the rule.<br>
+            2nd offense: Restricted participation in events/content or a minor penalty.<br>
+            3rd offense: Possible removal from the alliance depending on the situation, with restricted rejoin.<br>
+            Rule enforcement and exceptions are decided by R5 and responsible R4s on a case-by-case basis.<br>
+            Intentional or malicious violations may result in immediate removal without prior steps.
+          </span>
+          <span data-lang="pt">
+            1ª infração: Advertência e novo aviso sobre a regra.<br>
+            2ª infração: Restrição na participação de eventos/conteúdos ou penalidade leve.<br>
+            3ª infração: Possível expulsão conforme a situação e restrição de retorno.<br>
+            A aplicação das regras e exceções fica a critério do R5 e dos R4 responsáveis.<br>
+            Violações intencionais ou maliciosas podem resultar em expulsão imediata, sem etapas prévias.
+          </span><br>
+        </div>
+        <br>
+        <h2>
+          <span data-lang="ko">👑 R5가 전하는 말</span>
+          <span data-lang="en">👑 Message from R5</span>
+          <span data-lang="pt">👑 Mensagem do R5</span>
+        </h2>
+        <div class="empty-box">
+          <span data-lang="ko">
+            우리는 모두 즐겁게 게임하기 위해 이곳에 모였습니다.<br>
+            OrCa가 현실의 어려움과 고단함을 잠시 내려놓고, 제3의 가족처럼 함께 웃으며 즐길 수 있는 따뜻한 공간이 되었으면 합니다.<br>
+            혹시 개인적인 사정으로 행사 참여가 어렵거나 일시적으로 활동하기 힘든 상황이라면 부담 갖지 말고 R5 또는 R4에게 편하게 말씀해 주세요.<br>
+            OrCa는 언제나 연맹원 여러분의 현실을 우선으로 생각하며, 충분히 쉬고 다시 돌아오실 때까지 기다릴 마음이 있습니다.<br>
+            혼자 걱정하거나 미안해하지 않으셔도 됩니다. 운영진과 긴밀히 소통하며 각자의 상황을 나눠주세요.<br>
+            서로 배려하고 의지하며 오래도록 함께할 수 있는 OrCa를 만들어가겠습니다.<br><br>
+            언제나 함께해 주셔서 감사합니다. 💙
+          </span>
+          <span data-lang="en">
+            We all gathered here to have fun playing the game together.<br>
+            I hope OrCa can be a warm place where you can set aside real-life stress for a while and laugh together like
+            a second family.<br>
+            If personal circumstances make it hard to join events or stay active temporarily, please feel free to let R5
+            or R4 know without any pressure.<br>
+            OrCa always puts our members' real lives first and is more than willing to wait until you rest well and
+            return.<br>
+            You don't need to worry alone or feel sorry—stay in touch with leadership and share your situation.<br>
+            Let's build an OrCa where we care for and rely on each other for a long time.<br><br>
+            Thank you for always being with us. 💙
+          </span>
+          <span data-lang="pt">
+            Todos nós nos reunimos aqui para nos divertir jogando juntos.<br>
+            Espero que a OrCa seja um espaço acolhedor onde possamos deixar um pouco de lado o cansaço do dia a dia e
+            rir juntos como uma família.<br>
+            Se por motivos pessoais ficar difícil participar dos eventos ou manter a atividade temporariamente, avise o
+            R5 ou R4 sem pressão.<br>
+            A OrCa sempre coloca a vida real dos membros em primeiro lugar e estará esperando você descansar e
+            voltar.<br>
+            Não precisa se preocupar sozinho nem se sentir culpado — converse com a liderança e compartilhe sua
+            situação.<br>
+            Vamos construir uma OrCa onde cuidamos e apoiamos uns aos outros por muito tempo.<br><br>
+            Obrigado por estarem sempre conosco. 💙
+          </span><br>
         </div>
       </section>
 
       <!-- 영광의 원정 투력 정보 (한글 변환) -->
       <section id="honorable-campaign" class="tab-content">
-        <h2>🫧 영광의 원정 (스테이지 별 클리어 권장 투력)</h2>
-        <p class="guide-text">* 스테이지 20 보스 투력의 85% 기준 (단위: M)</p>
-        <p class="guide-text" style="margin-bottom: 12px; color: #e74c3c;">* 혼합 부대나 비추천 부대 유형 사용 시 원하지 않는 결과가 나올 수 있습니다.
+        <h2>
+          <span data-lang="ko">🫧 영광의 원정 (스테이지 별 클리어 권장 투력)</span>
+          <span data-lang="en">🫧 Honorable Campaign (Recommended Clear Power per Stage)</span>
+          <span data-lang="pt">🫧 Campanha Honrosa (Poder Recomendado por Fase)</span>
+        </h2>
+        <p class="guide-text">
+          <span data-lang="ko">* 스테이지 20 보스 투력의 85% 기준 (단위: M)</span>
+          <span data-lang="en">* Based on 85% of Stage 20 Boss Power (Unit: M)</span>
+          <span data-lang="pt">* Baseado em 85% do Poder do Chefe da Fase 20 (Unidade: M)</span>
+        </p>
+        <p class="guide-text" style="margin-bottom: 12px; color: #e74c3c;">
+          <span data-lang="ko">* 혼합 부대나 비추천 부대 유형 사용 시 원하지 않는 결과가 나올 수 있습니다.</span>
+          <span data-lang="en">* Using mixed squads or non-recommended troop types may lead to unexpected
+            results.</span>
+          <span data-lang="pt">* Usar esquadrões mistos ou tipos de tropas não recomendados pode gerar resultados
+            indesejados.</span>
         </p>
 
         <div class="table-responsive">
           <table class="campaign-table">
             <thead>
               <tr>
-                <th>단계</th>
-                <th>탱크</th>
-                <th>비행기</th>
-                <th>미사일</th>
-                <th>단계</th>
-                <th>탱크</th>
-                <th>비행기</th>
-                <th>미사일</th>
+                <th>
+                  <span data-lang="ko">단계</span>
+                  <span data-lang="en">Stage</span>
+                  <span data-lang="pt">Fase</span>
+                </th>
+                <th>
+                  <span data-lang="ko">탱크</span>
+                  <span data-lang="en">Tank</span>
+                  <span data-lang="pt">Tanque</span>
+                </th>
+                <th>
+                  <span data-lang="ko">비행기</span>
+                  <span data-lang="en">Aircraft</span>
+                  <span data-lang="pt">Aeronave</span>
+                </th>
+                <th>
+                  <span data-lang="ko">미사일</span>
+                  <span data-lang="en">Missile</span>
+                  <span data-lang="pt">Míssil</span>
+                </th>
+                <th>
+                  <span data-lang="ko">단계</span>
+                  <span data-lang="en">Stage</span>
+                  <span data-lang="pt">Fase</span>
+                </th>
+                <th>
+                  <span data-lang="ko">탱크</span>
+                  <span data-lang="en">Tank</span>
+                  <span data-lang="pt">Tanque</span>
+                </th>
+                <th>
+                  <span data-lang="ko">비행기</span>
+                  <span data-lang="en">Aircraft</span>
+                  <span data-lang="pt">Aeronave</span>
+                </th>
+                <th>
+                  <span data-lang="ko">미사일</span>
+                  <span data-lang="en">Missile</span>
+                  <span data-lang="pt">Míssil</span>
+                </th>
               </tr>
             </thead>
             <tbody>
@@ -334,17 +715,41 @@
 
       <!-- 영웅 경험치 소모량 섹션 -->
       <section id="hero-exp" class="tab-content">
-        <h2>📊 영웅 경험치 소모량</h2>
-        <p class="guide-text" style="margin-bottom: 16px;">레벨 구간별 영웅 경험치 누적 및 소모량 요약 (단위: G)</p>
+        <h2>
+          <span data-lang="ko">📊 영웅 경험치 소모량</span>
+          <span data-lang="en">📊 Hero EXP Cost</span>
+          <span data-lang="pt">📊 Custo de EXP de Herói</span>
+        </h2>
+        <p class="guide-text" style="margin-bottom: 16px;">
+          <span data-lang="ko">레벨 구간별 영웅 경험치 누적 및 소모량 요약 (단위: G)</span>
+          <span data-lang="en">Summary of Hero EXP cost and cumulative total by level range (Unit: G)</span>
+          <span data-lang="pt">Resumo do custo e total acumulado de EXP de Herói por faixa de nível (Unidade: G)</span>
+        </p>
 
         <div class="table-responsive">
           <table class="campaign-table">
             <thead>
               <tr>
-                <th>레벨 구간</th>
-                <th>구간별 소모량</th>
-                <th>누적 소모량</th>
-                <th>해제 조건 / 비고</th>
+                <th>
+                  <span data-lang="ko">레벨 구간</span>
+                  <span data-lang="en">Level Range</span>
+                  <span data-lang="pt">Faixa de Nível</span>
+                </th>
+                <th>
+                  <span data-lang="ko">구간별 소모량</span>
+                  <span data-lang="en">Range Cost</span>
+                  <span data-lang="pt">Custo da Faixa</span>
+                </th>
+                <th>
+                  <span data-lang="ko">누적 소모량</span>
+                  <span data-lang="en">Cumulative Cost</span>
+                  <span data-lang="pt">Custo Acumulado</span>
+                </th>
+                <th>
+                  <span data-lang="ko">해제 조건 / 비고</span>
+                  <span data-lang="en">Unlock Req / Note</span>
+                  <span data-lang="pt">Requisito / Nota</span>
+                </th>
               </tr>
             </thead>
             <tbody>
@@ -352,67 +757,111 @@
                 <td>1 ~ 150</td>
                 <td>-</td>
                 <td><strong>5.25G</strong></td>
-                <td>본부(HQ) 30</td>
+                <td>
+                  <span data-lang="ko">본부(HQ) 30</span>
+                  <span data-lang="en">HQ 30</span>
+                  <span data-lang="pt">QG (HQ) 30</span>
+                </td>
               </tr>
               <tr>
                 <td>151 ~ 155</td>
                 <td>1.15G</td>
                 <td>6.40G</td>
-                <td>본부(HQ) 31</td>
+                <td>
+                  <span data-lang="ko">본부(HQ) 31</span>
+                  <span data-lang="en">HQ 31</span>
+                  <span data-lang="pt">QG (HQ) 31</span>
+                </td>
               </tr>
               <tr>
                 <td>156 ~ 160</td>
                 <td>1.53G</td>
                 <td>7.92G</td>
-                <td>본부(HQ) 32</td>
+                <td>
+                  <span data-lang="ko">본부(HQ) 32</span>
+                  <span data-lang="en">HQ 32</span>
+                  <span data-lang="pt">QG (HQ) 32</span>
+                </td>
               </tr>
               <tr>
                 <td>161 ~ 165</td>
                 <td>1.90G</td>
                 <td>9.82G</td>
-                <td>본부(HQ) 33</td>
+                <td>
+                  <span data-lang="ko">본부(HQ) 33</span>
+                  <span data-lang="en">HQ 33</span>
+                  <span data-lang="pt">QG (HQ) 33</span>
+                </td>
               </tr>
               <tr>
                 <td>166 ~ 170</td>
                 <td>2.43G</td>
                 <td>12.25G</td>
-                <td>본부(HQ) 34</td>
+                <td>
+                  <span data-lang="ko">본부(HQ) 34</span>
+                  <span data-lang="en">HQ 34</span>
+                  <span data-lang="pt">QG (HQ) 34</span>
+                </td>
               </tr>
               <tr>
                 <td>171 ~ 175</td>
                 <td>3.05G</td>
                 <td>15.30G</td>
-                <td>본부(HQ) 35</td>
+                <td>
+                  <span data-lang="ko">본부(HQ) 35</span>
+                  <span data-lang="en">HQ 35</span>
+                  <span data-lang="pt">QG (HQ) 35</span>
+                </td>
               </tr>
               <tr>
                 <td><strong>1 ~ 155</strong></td>
                 <td>-</td>
                 <td><strong>6.40G</strong></td>
-                <td>전체 누적</td>
+                <td>
+                  <span data-lang="ko">전체 누적</span>
+                  <span data-lang="en">Total Cumulative</span>
+                  <span data-lang="pt">Total Acumulado</span>
+                </td>
               </tr>
               <tr>
                 <td><strong>1 ~ 160</strong></td>
                 <td>-</td>
                 <td><strong>7.92G</strong></td>
-                <td>전체 누적</td>
+                <td>
+                  <span data-lang="ko">전체 누적</span>
+                  <span data-lang="en">Total Cumulative</span>
+                  <span data-lang="pt">Total Acumulado</span>
+                </td>
               </tr>
               <tr>
                 <td><strong>1 ~ 165</strong></td>
                 <td>-</td>
                 <td><strong>9.82G</strong></td>
-                <td>전체 누적</td>
+                <td>
+                  <span data-lang="ko">전체 누적</span>
+                  <span data-lang="en">Total Cumulative</span>
+                  <span data-lang="pt">Total Acumulado</span>
+                </td>
               </tr>
               <tr>
                 <td><strong>1 ~ 170</strong></td>
                 <td>-</td>
                 <td><strong>12.25G</strong></td>
-                <td>전체 누적</td>
+                <td>
+                  <span data-lang="ko">전체 누적</span>
+                  <span data-lang="en">Total Cumulative</span>
+                  <span data-lang="pt">Total Acumulado</span>
+                </td>
               </tr>
               <tr>
                 <td><strong>1 ~ 175</strong></td>
                 <td>-</td>
                 <td><strong>15.30G</strong></td>
-                <td>전체 누적</td>
+                <td>
+                  <span data-lang="ko">전체 누적</span>
+                  <span data-lang="en">Total Cumulative</span>
+                  <span data-lang="pt">Total Acumulado</span>
+                </td>
               </tr>
             </tbody>
           </table>
@@ -421,19 +870,51 @@
 
       <!-- 드론 부품 소모량 (계산 항목 2) -->
       <section id="calc-2" class="tab-content">
-        <h2>🛸 드론 부품 레벨별 소모량</h2>
-        <p class="guide-text" style="margin-bottom: 12px;">* 150레벨 이후부터는 매 레벨마다 부품이 소모됩니다.</p>
+        <h2>
+          <span data-lang="ko">🛸 드론 부품 레벨별 소모량</span>
+          <span data-lang="en">🛸 Drone Parts Cost by Level</span>
+          <span data-lang="pt">🛸 Custo de Peças de Drone por Nível</span>
+        </h2>
+        <p class="guide-text" style="margin-bottom: 12px;">
+          <span data-lang="ko">* 150레벨 이후부터는 매 레벨마다 부품이 소모됩니다.</span>
+          <span data-lang="en">* From Level 151 onward, parts are required for every single level.</span>
+          <span data-lang="pt">* A partir do nível 151, peças são necessárias a cada nível.</span>
+        </p>
 
         <div class="table-responsive">
           <table class="campaign-table">
             <thead>
               <tr>
-                <th>레벨</th>
-                <th>필요 부품</th>
-                <th>레벨</th>
-                <th>필요 부품</th>
-                <th>레벨</th>
-                <th>필요 부품</th>
+                <th>
+                  <span data-lang="ko">레벨</span>
+                  <span data-lang="en">Level</span>
+                  <span data-lang="pt">Nível</span>
+                </th>
+                <th>
+                  <span data-lang="ko">필요 부품</span>
+                  <span data-lang="en">Parts Required</span>
+                  <span data-lang="pt">Peças Necessárias</span>
+                </th>
+                <th>
+                  <span data-lang="ko">레벨</span>
+                  <span data-lang="en">Level</span>
+                  <span data-lang="pt">Nível</span>
+                </th>
+                <th>
+                  <span data-lang="ko">필요 부품</span>
+                  <span data-lang="en">Parts Required</span>
+                  <span data-lang="pt">Peças Necessárias</span>
+                </th>
+                <th>
+                  <span data-lang="ko">레벨</span>
+                  <span data-lang="en">Level</span>
+                  <span data-lang="pt">Nível</span>
+                </th>
+                <th>
+                  <span data-lang="ko">필요 부품</span>
+                  <span data-lang="en">Parts Required</span>
+                  <span data-lang="pt">Peças Necessárias</span>
+                </th>
               </tr>
             </thead>
             <tbody>
@@ -548,22 +1029,41 @@
 
       <!-- 전속무기 조각 소모량 계산기 (계산 항목 3) -->
       <section id="calc-3" class="tab-content">
-        <h2>⚔️ 전속무기 강화 조각 계산기</h2>
-        <p class="guide-text" style="margin-bottom: 20px;">원하는 레벨 구간을 선택하여 필요 조각 수량을 계산하세요.</p>
+        <h2>
+          <span data-lang="ko">⚔️ 전속무기 강화 조각 계산기</span>
+          <span data-lang="en">⚔️ Exclusive Weapon Shard Calculator</span>
+          <span data-lang="pt">⚔️ Calculadora de Fragmentos de Arma Exclusiva</span>
+        </h2>
+        <p class="guide-text" style="margin-bottom: 20px;">
+          <span data-lang="ko">원하는 레벨 구간을 선택하여 필요 조각 수량을 계산하세요.</span>
+          <span data-lang="en">Select a level range to calculate the required shards.</span>
+          <span data-lang="pt">Selecione uma faixa de níveis para calcular os fragmentos necessários.</span>
+        </p>
 
         <!-- 계산기 컨트롤 영역 -->
         <div class="calc-controls">
           <div class="calc-field">
-            <label for="from-level">From Level</label>
+            <label for="from-level">
+              <span data-lang="ko">시작 레벨</span>
+              <span data-lang="en">From Level</span>
+              <span data-lang="pt">Nível Inicial</span>
+            </label>
             <select id="from-level" class="calc-select"></select>
           </div>
           <div class="calc-field">
-            <label for="to-level">To Level</label>
+            <label for="to-level">
+              <span data-lang="ko">목표 레벨</span>
+              <span data-lang="en">To Level</span>
+              <span data-lang="pt">Nível Alvo</span>
+            </label>
             <select id="to-level" class="calc-select"></select>
           </div>
           <div class="calc-checkbox-field">
             <label class="checkbox-label">
-              <input type="checkbox" id="include-unlock"> Include Weapon Unlock Cost (0레벨 해제 비용 포함)
+              <input type="checkbox" id="include-unlock">
+              <span data-lang="ko">0레벨 해제 비용 포함</span>
+              <span data-lang="en">Include Level 0 Unlock Cost</span>
+              <span data-lang="pt">Incluir Custo de Desbloqueio (Nv. 0)</span>
             </label>
           </div>
         </div>
@@ -576,55 +1076,103 @@
 
         <!-- 참고용 전체 테이블 -->
         <div class="table-responsive" style="margin-top: 30px;">
-          <h3 style="font-size: 1.1rem; color: var(--primary-color); margin-bottom: 10px;">📊 구간별 상세 데이터 참고</h3>
+          <h3 style="font-size: 1.1rem; color: var(--primary-color); margin-bottom: 10px;">
+            <span data-lang="ko">📊 구간별 상세 데이터 참고</span>
+            <span data-lang="en">📊 Detailed Reference by Range</span>
+            <span data-lang="pt">📊 Referência Detalhada por Faixa</span>
+          </h3>
           <table class="campaign-table">
             <thead>
               <tr>
-                <th>Level Range</th>
-                <th>Shards per Level</th>
-                <th>Total for Range</th>
-                <th>Running Total</th>
+                <th>
+                  <span data-lang="ko">레벨 구간</span>
+                  <span data-lang="en">Level Range</span>
+                  <span data-lang="pt">Faixa de Nível</span>
+                </th>
+                <th>
+                  <span data-lang="ko">레벨당 조각</span>
+                  <span data-lang="en">Shards per Level</span>
+                  <span data-lang="pt">Fragmentos por Nível</span>
+                </th>
+                <th>
+                  <span data-lang="ko">구간 합계</span>
+                  <span data-lang="en">Total for Range</span>
+                  <span data-lang="pt">Total da Faixa</span>
+                </th>
+                <th>
+                  <span data-lang="ko">누적 합계</span>
+                  <span data-lang="en">Running Total</span>
+                  <span data-lang="pt">Total Acumulado</span>
+                </th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>Unlock (0 to 1)</td>
+                <td>
+                  <span data-lang="ko">해제 (0 → 1)</span>
+                  <span data-lang="en">Unlock (0 to 1)</span>
+                  <span data-lang="pt">Desbloqueio (0 a 1)</span>
+                </td>
                 <td>50</td>
                 <td>50</td>
                 <td>50</td>
               </tr>
               <tr>
-                <td>2 to 5</td>
+                <td>
+                  <span data-lang="ko">2 → 5</span>
+                  <span data-lang="en">2 to 5</span>
+                  <span data-lang="pt">2 a 5</span>
+                </td>
                 <td>20</td>
                 <td>80</td>
                 <td>130</td>
               </tr>
               <tr>
-                <td>6 to 10</td>
+                <td>
+                  <span data-lang="ko">6 → 10</span>
+                  <span data-lang="en">6 to 10</span>
+                  <span data-lang="pt">6 a 10</span>
+                </td>
                 <td>40</td>
                 <td>200</td>
                 <td>330</td>
               </tr>
               <tr>
-                <td>11 to 15</td>
+                <td>
+                  <span data-lang="ko">11 → 15</span>
+                  <span data-lang="en">11 to 15</span>
+                  <span data-lang="pt">11 a 15</span>
+                </td>
                 <td>60</td>
                 <td>300</td>
                 <td>630</td>
               </tr>
               <tr>
-                <td>16 to 20</td>
+                <td>
+                  <span data-lang="ko">16 → 20</span>
+                  <span data-lang="en">16 to 20</span>
+                  <span data-lang="pt">16 a 20</span>
+                </td>
                 <td>100</td>
                 <td>500</td>
                 <td>1.13k (1,130)</td>
               </tr>
               <tr>
-                <td>21 to 25</td>
+                <td>
+                  <span data-lang="ko">21 → 25</span>
+                  <span data-lang="en">21 to 25</span>
+                  <span data-lang="pt">21 a 25</span>
+                </td>
                 <td>150</td>
                 <td>750</td>
                 <td>1.88k (1,880)</td>
               </tr>
               <tr>
-                <td>26 to 30</td>
+                <td>
+                  <span data-lang="ko">26 → 30</span>
+                  <span data-lang="en">26 to 30</span>
+                  <span data-lang="pt">26 a 30</span>
+                </td>
                 <td>200</td>
                 <td>1.00k</td>
                 <td>2.88k (2,880)</td>
@@ -633,20 +1181,36 @@
           </table>
         </div>
       </section>
+
       <!-- 오버로드 계산기 (계산 항목 6) -->
       <section id="calc-6" class="tab-content">
-        <h2>🦍 오버로드 훈련 및 친밀도 계산기</h2>
-        <p class="guide-text" style="margin-bottom: 20px;">목표 레벨에 따른 필요 훈련가이드(Guidebooks), 훈련확인증(Certificates), 그리고
-          친밀도배지(Badges) 소모량을 계산하세요.</p>
+        <h2>
+          <span data-lang="ko">🦍 오버로드 훈련 및 친밀도 계산기</span>
+          <span data-lang="en">🦍 Overlord Training & Bond Calculator</span>
+          <span data-lang="pt">🦍 Calculadora de Treinamento e Vínculo do Overlord</span>
+        </h2>
+        <p class="guide-text" style="margin-bottom: 20px;">
+          <span data-lang="ko">목표 레벨에 따른 필요 훈련가이드(Guidebooks), 훈련확인증(Certificates), 그리고 친밀도배지(Badges) 소모량을 계산하세요.</span>
+          <span data-lang="en">Calculate required Guidebooks, Certificates, and Bond Badges for your target level.</span>
+          <span data-lang="pt">Calcule os Guias de Treinamento, Certificados e Emblemas de Vínculo necessários para o nível alvo.</span>
+        </p>
 
         <!-- 계산기 컨트롤 영역 -->
         <div class="calc-controls">
           <div class="calc-field">
-            <label for="overlord-from-level">From Level</label>
+            <label for="overlord-from-level">
+              <span data-lang="ko">시작 레벨</span>
+              <span data-lang="en">From Level</span>
+              <span data-lang="pt">Nível Inicial</span>
+            </label>
             <select id="overlord-from-level" class="calc-select"></select>
           </div>
           <div class="calc-field">
-            <label for="overlord-to-level">To Level</label>
+            <label for="overlord-to-level">
+              <span data-lang="ko">목표 레벨</span>
+              <span data-lang="en">To Level</span>
+              <span data-lang="pt">Nível Alvo</span>
+            </label>
             <select id="overlord-to-level" class="calc-select"></select>
           </div>
         </div>
@@ -655,208 +1219,472 @@
         <div class="calc-result-box"
           style="display: flex; justify-content: space-around; text-align: center; margin-top: 20px; padding: 15px; background: rgba(0,0,0,0.02); border-radius: 8px;">
           <div>
-            <p style="font-size: 0.9rem; color: #666;">필요 훈련가이드</p>
+            <p style="font-size: 0.9rem; color: #666;">
+              <span data-lang="ko">필요 훈련가이드</span>
+              <span data-lang="en">Guidebooks Needed</span>
+              <span data-lang="pt">Guias Necessários</span>
+            </p>
             <div id="result-guidebooks" class="result-number" style="font-size: 1.5rem; font-weight: bold;">0</div>
           </div>
           <div>
-            <p style="font-size: 0.9rem; color: #666;">필요 훈련확인증</p>
+            <p style="font-size: 0.9rem; color: #666;">
+              <span data-lang="ko">필요 훈련확인증</span>
+              <span data-lang="en">Certificates Needed</span>
+              <span data-lang="pt">Certificados Necessários</span>
+            </p>
             <div id="result-certificates" class="result-number" style="font-size: 1.5rem; font-weight: bold;">0</div>
           </div>
           <div>
-            <p style="font-size: 0.9rem; color: #666;">필요 친밀도배지</p>
+            <p style="font-size: 0.9rem; color: #666;">
+              <span data-lang="ko">필요 친밀도배지</span>
+              <span data-lang="en">Bond Badges Needed</span>
+              <span data-lang="pt">Emblemas Necessários</span>
+            </p>
             <div id="result-badges" class="result-number"
               style="font-size: 1.5rem; font-weight: bold; color: var(--primary-color);">0</div>
           </div>
         </div>
       </section>
+
       <!-- 전투 기본 가이드 섹션 -->
       <section id="combat-guide" class="tab-content">
-        <h2>🛡️ 서버전</h2>
-        <p class="guide-text" style="margin-bottom: 20px;">서버전 승리를 위한 가이드입니다.</p>
+        <h2>
+          <span data-lang="ko">🛡️ 서버전</span>
+          <span data-lang="en">🛡️ Capitol War (SvS)</span>
+          <span data-lang="pt">🛡️ Guerra do Capitólio (SvS)</span>
+        </h2>
+        <p class="guide-text" style="margin-bottom: 20px;">
+          <span data-lang="ko">서버전 승리를 위한 가이드입니다.</span>
+          <span data-lang="en">A guide to winning Capitol War (SvS).</span>
+          <span data-lang="pt">Guia para vencer a Guerra do Capitólio (SvS).</span>
+        </p>
 
         <!-- 1. 병종 상성 안내 -->
         <div class="guide-card"
           style="margin-bottom: 25px; background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">1. 사전 준비</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">1. 사전 준비</span>
+            <span data-lang="en">1. Preparation</span>
+            <span data-lang="pt">1. Preparação</span>
+          </h3>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>서버전 목표</strong>
+            <strong>
+              <span data-lang="ko">서버전 목표</span>
+              <span data-lang="en">Capitol War Objectives</span>
+              <span data-lang="pt">Objetivos da Guerra do Capitólio</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>승리 조건 : 국회점령 50% 달성</li>
-            <li>캐논 : 각 위치별(4방위) 포탑을 점령하면 10초에 한 번씩 국회 내 적 유닛 1%를 타격합니다.(최대 4%) 투력과 상관 없이 유닛을 소모시키기 때문에 국회 점령에 큰 영향을
-              끼칩니다.</li>
-            <li>사전 일주일 간 획득한 점수에 따라 공수가 결정됩니다. 공격/방어에 따라 전략 및 대응을 달리합니다.</li>
-            <li>승리 시 보상과 함께 일반 장관 버프보다 좋은 정복자 버프를 획득할 수 있습니다.</li>
+            <li>
+              <span data-lang="ko">승리 조건 : 국회점령 50% 달성</span>
+              <span data-lang="en">Victory Condition: Reach 50% Capitol occupation.</span>
+              <span data-lang="pt">Condição de Vitória: Alcançar 50% de ocupação do Capitólio.</span>
+            </li>
+            <li>
+              <span data-lang="ko">캐논 : 각 위치별(4방위) 포탑을 점령하면 10초에 한 번씩 국회 내 적 유닛 1%를 타격합니다.(최대 4%) 투력과 상관 없이 유닛을 소모시키기 때문에 국회 점령에 큰 영향을 끼칩니다.</span>
+              <span data-lang="en">Cannons: Capturing each of the 4 turrets hits enemy troops inside the Capitol for 1% every 10 seconds (up to 4%). Because it drains troops regardless of power, it heavily impacts Capitol occupation.</span>
+              <span data-lang="pt">Canhões: Capturar cada uma das 4 torres atinge 1% das tropas inimigas no Capitólio a cada 10 segundos (até 4%). Como consome tropas independente do poder, afeta muito a ocupação.</span>
+            </li>
+            <li>
+              <span data-lang="ko">사전 일주일 간 획득한 점수에 따라 공수가 결정됩니다. 공격/방어에 따라 전략 및 대응을 달리합니다.</span>
+              <span data-lang="en">Attack/Defense roles are determined by points earned during the prior week. Adjust your strategy and response based on whether you are attacking or defending.</span>
+              <span data-lang="pt">Ataque e defesa são definidos pelos pontos obtidos na semana anterior. Adapte sua estratégia conforme o papel de ataque ou defesa.</span>
+            </li>
+            <li>
+              <span data-lang="ko">승리 시 보상과 함께 일반 장관 버프보다 좋은 정복자 버프를 획득할 수 있습니다.</span>
+              <span data-lang="en">Winning grants rewards along with Conqueror buffs that are stronger than regular President/Minister buffs.</span>
+              <span data-lang="pt">A vitória concede recompensas e buffs de Conquistador melhores que os buffs comuns de ministro.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>군종 상성 파악</strong>
+            <strong>
+              <span data-lang="ko">군종 상성 파악</span>
+              <span data-lang="en">Troop Type Matchups</span>
+              <span data-lang="pt">Vantagem de Tipos de Tropas</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>탱크 ＞ 미사일 ＞ 비행기 ＞ 미사일</li>
-            <li>상대 주요 유저들의 군종을 파악 후 공격, 방어 시 피해를 최소화 합니다.</li>
-            <li>유리한 군종의 유저가 흔히 얘기하는 담당일진을 해주시면 좋겠습니다.</li>
+            <li>
+              <span data-lang="ko">탱크 ＞ 미사일 ＞ 비행기 ＞ 미사일</span>
+              <span data-lang="en">Tank &gt; Missile &gt; Aircraft &gt; Tank (Counter cycle)</span>
+              <span data-lang="pt">Tanque &gt; Míssil &gt; Aeronave &gt; Tanque</span>
+            </li>
+            <li>
+              <span data-lang="ko">상대 주요 유저들의 군종을 파악 후 공격, 방어 시 피해를 최소화 합니다.</span>
+              <span data-lang="en">Identify key opponents' troop types to minimize losses when attacking or defending.</span>
+              <span data-lang="pt">Identifique os tipos de tropa dos principais adversários para minimizar perdas ao atacar ou defender.</span>
+            </li>
+            <li>
+              <span data-lang="ko">유리한 군종의 유저가 흔히 얘기하는 담당일진을 해주시면 좋겠습니다.</span>
+              <span data-lang="en">Players with advantageous troop types should step up to focus on matching targets.</span>
+              <span data-lang="pt">Jogadores com tipo de tropa vantajoso devem focar nos alvos correspondentes.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>역할 부여</strong>
+            <strong>
+              <span data-lang="ko">역할 부여</span>
+              <span data-lang="en">Role Assignment</span>
+              <span data-lang="pt">Atribuição de Funções</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>운영진의 지시에 따라 역할을 담당합니다.</li>
-            <li>① 국회에 1군, 포탑에 2군을 배치</li>
-            <li>② 국회에 1군, 2군으로 고투력 유저 방어를 지원</li>
-            <li>③ 포탑에 1군, 2군으로 고투력 유저 방어를 지원</li>
-            <li>④ 1,2군 모두 머드 내 적군 타격에 집중</li>
-            <li>⑤ 머드 밖에서 국회에 1군, 포탑에 2군을 배치</li>
-            <li>위 사항은 전투 구도에 따라 상시 변경될 수 있습니다.</li>
+            <li>
+              <span data-lang="ko">운영진의 지시에 따라 역할을 담당합니다.</span>
+              <span data-lang="en">Follow leadership instructions for your assigned role.</span>
+              <span data-lang="pt">Assuma a função conforme as instruções da liderança.</span>
+            </li>
+            <li>
+              <span data-lang="ko">① 국회에 1군, 포탑에 2군을 배치</span>
+              <span data-lang="en">① Place Squad 1 in the Capitol and Squad 2 in a Turret.</span>
+              <span data-lang="pt">① Posicione o Esquadrão 1 no Capitólio e o Esquadrão 2 na Torre.</span>
+            </li>
+            <li>
+              <span data-lang="ko">② 국회에 1군, 2군으로 고투력 유저 방어를 지원</span>
+              <span data-lang="en">② Place Squad 1 in the Capitol and use Squad 2 to reinforce high-power allies.</span>
+              <span data-lang="pt">② Coloque o Esquadrão 1 no Capitólio e use o Esquadrão 2 para reforçar aliados fortes.</span>
+            </li>
+            <li>
+              <span data-lang="ko">③ 포탑에 1군, 2군으로 고투력 유저 방어를 지원</span>
+              <span data-lang="en">③ Place Squad 1 in a Turret and use Squad 2 to reinforce high-power allies.</span>
+              <span data-lang="pt">③ Coloque o Esquadrão 1 na Torre e use o Esquadrão 2 para reforçar aliados fortes.</span>
+            </li>
+            <li>
+              <span data-lang="ko">④ 1,2군 모두 머드 내 적군 타격에 집중</span>
+              <span data-lang="en">④ Focus both Squad 1 and Squad 2 on hitting enemies inside the mud.</span>
+              <span data-lang="pt">④ Foque os Esquadrões 1 e 2 em atacar inimigos dentro da lama (mud).</span>
+            </li>
+            <li>
+              <span data-lang="ko">⑤ 머드 밖에서 국회에 1군, 포탑에 2군을 배치</span>
+              <span data-lang="en">⑤ From outside the mud, send Squad 1 to the Capitol and Squad 2 to a Turret.</span>
+              <span data-lang="pt">⑤ De fora da lama, envie o Esquadrão 1 ao Capitólio e o Esquadrão 2 à Torre.</span>
+            </li>
+            <li>
+              <span data-lang="ko">위 사항은 전투 구도에 따라 상시 변경될 수 있습니다.</span>
+              <span data-lang="en">Roles may change at any time depending on how the battle unfolds.</span>
+              <span data-lang="pt">Essas funções podem mudar a qualquer momento conforme a batalha.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>준비사항</strong>
+            <strong>
+              <span data-lang="ko">준비사항</span>
+              <span data-lang="en">Checklist</span>
+              <span data-lang="pt">Preparativos</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>전투 중 빠른 위치선점 및 이동을 위한 고급기지이동을 연맹상점과 VIP상점을 통해 확보해둡니다.</li>
-            <li>빠른 정찰을 통한 타격 대상 선정을 위해 경계탑 및 정찰기 레벨을 올립니다.</li>
-            <li>부대 이동속도는 전투에 큰 영향을 미치기 때문에 주 사용 부대(1/4)의 레벨을 올립니다.</li>
-            <li>전투에 활용 가능한 직업(엔지니어/전쟁리더) 스킬을 확보해둡니다.(쿨타임 관리)</li>
+            <li>
+              <span data-lang="ko">전투 중 빠른 위치선점 및 이동을 위한 고급기지이동을 연맹상점과 VIP상점을 통해 확보해둡니다.</span>
+              <span data-lang="en">Stock up on Advanced Teleports from the Alliance and VIP shops for quick positioning and movement during battle.</span>
+              <span data-lang="pt">Garanta Teletransportes Avançados nas lojas da Aliança e VIP para reposicionamento rápido.</span>
+            </li>
+            <li>
+              <span data-lang="ko">빠른 정찰을 통한 타격 대상 선정을 위해 경계탑 및 정찰기 레벨을 올립니다.</span>
+              <span data-lang="en">Upgrade your Watchtower and Recon Plane to scout faster and pick targets quickly.</span>
+              <span data-lang="pt">Melhore a Torre de Vigia e o Avião de Reconhecimento para mapear alvos mais rápido.</span>
+            </li>
+            <li>
+              <span data-lang="ko">부대 이동속도는 전투에 큰 영향을 미치기 때문에 주 사용 부대(1/4)의 레벨을 올립니다.</span>
+              <span data-lang="en">March speed greatly affects combat, so upgrade your main squads (1/4).</span>
+              <span data-lang="pt">A velocidade de marcha influencia muito o combate, então evolua seus esquadrões principais (1/4).</span>
+            </li>
+            <li>
+              <span data-lang="ko">전투에 활용 가능한 직업(엔지니어/전쟁리더) 스킬을 확보해둡니다.(쿨타임 관리)</span>
+              <span data-lang="en">Prepare combat profession skills (Engineer / War Leader) and watch their cooldowns.</span>
+              <span data-lang="pt">Prepare habilidades de profissão para combate (Engenheiro / Líder de Guerra) e controle as recargas.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>🔥참여율에 따라 승패가 갈립니다.🔥</strong>
+            <strong>
+              <span data-lang="ko">🔥참여율에 따라 승패가 갈립니다.🔥</span>
+              <span data-lang="en">🔥 Turnout decides victory or defeat. 🔥</span>
+              <span data-lang="pt">🔥 A participação decide a vitória ou a derrota. 🔥</span>
+            </strong>
           </p>
         </div>
 
         <!-- 2. 영웅 배치 및 덱 구성 -->
         <div class="guide-card"
           style="margin-bottom: 25px; background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">2. 서버전 준비 (22:30)</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">2. 서버전 준비 (22:30)</span>
+            <span data-lang="en">2. Pre-Battle Setup (22:30)</span>
+            <span data-lang="pt">2. Preparação Pré-Batalha (22:30)</span>
+          </h3>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>머드 내 배치 파악</strong>
+            <strong>
+              <span data-lang="ko">머드 내 배치 파악</span>
+              <span data-lang="en">Mud Positioning</span>
+              <span data-lang="pt">Posicionamento na Lama</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>운영진의 지시에 따라 사전 부여된 머드 내 배치로 이동합니다.</li>
-            <li>고투력 유저는 국회 최근접으로 붙어서, 나머지 유저들은 고투력 유저를 감싸는 형태로 배치.</li>
+            <li>
+              <span data-lang="ko">운영진의 지시에 따라 사전 부여된 머드 내 배치로 이동합니다.</span>
+              <span data-lang="en">Move to your assigned spot inside the mud following leadership instructions.</span>
+              <span data-lang="pt">Mova-se para a posição designada na lama conforme as instruções da liderança.</span>
+            </li>
+            <li>
+              <span data-lang="ko">고투력 유저는 국회 최근접으로 붙어서, 나머지 유저들은 고투력 유저를 감싸는 형태로 배치.</span>
+              <span data-lang="en">High-power players take spots closest to the Capitol, while others surround them as a screen.</span>
+              <span data-lang="pt">Jogadores mais fortes ficam mais perto do Capitólio, e os demais formam um cinturão ao redor.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>자리 선점</strong>
+            <strong>
+              <span data-lang="ko">자리 선점</span>
+              <span data-lang="en">Securing Spots</span>
+              <span data-lang="pt">Garantindo Posições</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>공격을 당할 수 있으나 자리 선점을 위해 전투는 불가피합니다.</li>
-            <li>애쉬되거나 피해가 클 경우 랜덤이동 혹은 서버간 이동 후 다시 국회 최근접 위치로 이동합니다.</li>
+            <li>
+              <span data-lang="ko">공격을 당할 수 있으나 자리 선점을 위해 전투는 불가피합니다.</span>
+              <span data-lang="en">You may be attacked, but fighting is unavoidable to secure key positions.</span>
+              <span data-lang="pt">Você pode ser atacado, mas lutar é inevitável para garantir boas posições.</span>
+            </li>
+            <li>
+              <span data-lang="ko">애쉬되거나 피해가 클 경우 랜덤이동 혹은 서버간 이동 후 다시 국회 최근접 위치로 이동합니다.</span>
+              <span data-lang="en">If burned or heavily damaged, use a Random Teleport or Cross-Server Teleport and return close to the Capitol.</span>
+              <span data-lang="pt">Se queimar ou sofrer dano pesado, use Teleporte Aleatório ou entre servidores e volte perto do Capitólio.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>전투</strong>
+            <strong>
+              <span data-lang="ko">전투</span>
+              <span data-lang="en">Combat</span>
+              <span data-lang="pt">Combate</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>서버전 시작(23:00) 전 머드 내 부대 이동속도 제한이 적용되지 않습니다. 따라서 빠른 행군속도를 활용한 적 유저 정리가 필요합니다.</li>
-            <li>기지 파괴 후 엔지니어 스킬을 활용한 잔해 제거를 통해 해당 위치를 확보합니다.</li>
-            <li>정찰을 활용해 상대 방어 부대를 뚫을 수 없는 경우 방어 우선으로 전투를 진행하며 고투력 유저와 협력하여 상대를 제거합니다.</li>
-            <li>머드 밖 유저는 최대한 머드 내 아군 기지를 보호합니다.</li>
+            <li>
+              <span data-lang="ko">서버전 시작(23:00) 전 머드 내 부대 이동속도 제한이 적용되지 않습니다. 따라서 빠른 행군속도를 활용한 적 유저 정리가 필요합니다.</span>
+              <span data-lang="en">Before Capitol War starts (23:00), mud march speed penalties do not apply—use fast march speed to clear out nearby enemies.</span>
+              <span data-lang="pt">Antes do início da guerra (23:00), não há restrição de velocidade na lama; aproveite a marcha rápida para limpar inimigos.</span>
+            </li>
+            <li>
+              <span data-lang="ko">기지 파괴 후 엔지니어 스킬을 활용한 잔해 제거를 통해 해당 위치를 확보합니다.</span>
+              <span data-lang="en">After burning a base, clear debris with Engineer skills to claim the spot.</span>
+              <span data-lang="pt">Após destruir uma base, remova os destroços com habilidades de Engenheiro para ocupar o local.</span>
+            </li>
+            <li>
+              <span data-lang="ko">정찰을 활용해 상대 방어 부대를 뚫을 수 없는 경우 방어 우선으로 전투를 진행하며 고투력 유저와 협력하여 상대를 제거합니다.</span>
+              <span data-lang="en">Scout first; if you cannot break an enemy's defense, prioritize defense and team up with high-power allies to clear them.</span>
+              <span data-lang="pt">Faça reconhecimento; se não conseguir furar a defesa inimiga, priorize defender e coopere com aliados fortes.</span>
+            </li>
+            <li>
+              <span data-lang="ko">머드 밖 유저는 최대한 머드 내 아군 기지를 보호합니다.</span>
+              <span data-lang="en">Players outside the mud should protect allied bases inside the mud as much as possible.</span>
+              <span data-lang="pt">Quem estiver fora da lama deve proteger ao máximo as bases aliadas dentro da lama.</span>
+            </li>
           </ul>
         </div>
 
         <div class="guide-card"
           style="background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">3. 서버전 시작 (23:00)</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">3. 서버전 시작 (23:00)</span>
+            <span data-lang="en">3. Capitol War Start (23:00)</span>
+            <span data-lang="pt">3. Início da Guerra do Capitólio (23:00)</span>
+          </h3>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>국회</strong>
+            <strong>
+              <span data-lang="ko">국회</span>
+              <span data-lang="en">Capitol</span>
+              <span data-lang="pt">Capitólio</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>사전 부여된 역할에 따라 국회를 점령합니다.</li>
+            <li>
+              <span data-lang="ko">사전 부여된 역할에 따라 국회를 점령합니다.</span>
+              <span data-lang="en">Occupy the Capitol according to your pre-assigned role.</span>
+              <span data-lang="pt">Ocupe o Capitólio de acordo com sua função pré-definida.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>캐논</strong>
+            <strong>
+              <span data-lang="ko">캐논</span>
+              <span data-lang="en">Cannons</span>
+              <span data-lang="pt">Canhões</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>사전 부여된 역할에 따라 캐논을 점령합니다.</li>
+            <li>
+              <span data-lang="ko">사전 부여된 역할에 따라 캐논을 점령합니다.</span>
+              <span data-lang="en">Capture the Cannons according to your pre-assigned role.</span>
+              <span data-lang="pt">Capture os Canhões de acordo com sua função pré-definida.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>전투</strong>
+            <strong>
+              <span data-lang="ko">전투</span>
+              <span data-lang="en">Combat</span>
+              <span data-lang="pt">Combate</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>사전 부여된 역할에 따라 상대 기지를 공격합니다.</li>
-            <li>정찰기의 속도는 행군속도와 상관 없이 동일하게 빨라 최대한 많은 적군을 정찰해 공격 목표를 정하고 빠르게 타격합니다.</li>
-            <li>전투 특성 상 빠른 이동이 필요하기 때문에 사전에 확보한 고급기지이동을 활용합니다.</li>
+            <li>
+              <span data-lang="ko">사전 부여된 역할에 따라 상대 기지를 공격합니다.</span>
+              <span data-lang="en">Attack enemy bases according to your assigned role.</span>
+              <span data-lang="pt">Ataque bases inimigas conforme sua função designada.</span>
+            </li>
+            <li>
+              <span data-lang="ko">정찰기의 속도는 행군속도와 상관 없이 동일하게 빨라 최대한 많은 적군을 정찰해 공격 목표를 정하고 빠르게 타격합니다.</span>
+              <span data-lang="en">Recon planes fly at the same fast speed regardless of march speed—scout as many enemies as possible to pick targets and strike quickly.</span>
+              <span data-lang="pt">Aviões de reconhecimento têm velocidade rápida fixa—faça o máximo de reconhecimento para escolher alvos e atacar rápido.</span>
+            </li>
+            <li>
+              <span data-lang="ko">전투 특성 상 빠른 이동이 필요하기 때문에 사전에 확보한 고급기지이동을 활용합니다.</span>
+              <span data-lang="en">Since fast repositioning is essential in battle, make use of the Advanced Teleports you prepared beforehand.</span>
+              <span data-lang="pt">Como a movimentação rápida é essencial na batalha, use os Teletransportes Avançados preparados antes.</span>
+            </li>
           </ul>
           <br>
         </div>
         <br>
         <div class="guide-card"
           style="background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">4. 서버전 종료</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">4. 서버전 종료</span>
+            <span data-lang="en">4. Capitol War End</span>
+            <span data-lang="pt">4. Fim da Guerra do Capitólio</span>
+          </h3>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>보상</strong>
+            <strong>
+              <span data-lang="ko">보상</span>
+              <span data-lang="en">Rewards</span>
+              <span data-lang="pt">Recompensas</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
             <li>....</li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>버프</strong>
+            <strong>
+              <span data-lang="ko">버프</span>
+              <span data-lang="en">Buffs</span>
+              <span data-lang="pt">Buffs</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
             <li>....</li>
           </ul>
         </div>
       </section>
+
       <section id="battle-tool" class="tab-content active">
-        <h2>공성 배치 툴</h2>
+        <h2>
+          <span data-lang="ko">공성 배치 툴</span>
+          <span data-lang="en">Siege Layout Tool</span>
+          <span data-lang="pt">Ferramenta de Cerco</span>
+        </h2>
         <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-          <strong>사용방법</strong>
+          <strong>
+            <span data-lang="ko">사용방법</span>
+            <span data-lang="en">How to Use</span>
+            <span data-lang="pt">Como Usar</span>
+          </strong>
         </p>
         <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-          <li>국회/도시/요새 각 크기에 따른 맵 설정 후 기지, 메모를 생성하여 맵 위에 드래그&드랍 합니다.</li>
+          <li>
+            <span data-lang="ko">국회/도시/요새 각 크기에 따른 맵 설정 후 기지, 메모를 생성하여 맵 위에 드래그&드랍 합니다.</span>
+            <span data-lang="en">Configure the map size for Capitol/City/Stronghold, then create bases and memos and drag & drop them onto the map.</span>
+            <span data-lang="pt">Configure o tamanho do mapa para Capitólio/Cidade/Fortaleza, crie bases e notas e arraste-as para o mapa.</span>
+          </li>
         </ul>
         <br>
         <div class="tool-layout">
           <div class="tool-controls">
             <div class="control-group">
-              <label>맵 크기 (N x N):</label>
+              <label>
+                <span data-lang="ko">맵 크기 (N x N):</span>
+                <span data-lang="en">Map Size (N x N):</span>
+                <span data-lang="pt">Tamanho do Mapa (N x N):</span>
+              </label>
               <input type="number" id="map-size-input" value="100" min="20" max="200">
             </div>
             <div class="control-group">
-              <label>머드 크기:</label>
+              <label>
+                <span data-lang="ko">머드 크기:</span>
+                <span data-lang="en">Mud Size:</span>
+                <span data-lang="pt">Tamanho da Lama:</span>
+              </label>
               <input type="number" id="mud-size-input" value="20" min="10" max="50">
             </div>
             <div class="control-group">
-              <label>국회 크기:</label>
+              <label>
+                <span data-lang="ko">국회 크기:</span>
+                <span data-lang="en">Capitol Size:</span>
+                <span data-lang="pt">Tamanho do Capitólio:</span>
+              </label>
               <input type="number" id="capitol-size-input" value="20" min="10" max="50">
             </div>
             <div class="control-group checkbox-group">
               <label class="checkbox-label">
-                <input type="checkbox" id="show-capitol-checkbox" checked> 국회 및 캐논 표시
+                <input type="checkbox" id="show-capitol-checkbox" checked>
+                <span data-lang="ko">국회 및 캐논 표시</span>
+                <span data-lang="en">Show Capitol & Cannons</span>
+                <span data-lang="pt">Mostrar Capitólio e Canhões</span>
               </label>
             </div>
-            <button id="apply-map-config">맵 재생성</button>
-            <button id="clear-all-btn">모든 배치 초기화</button>
+            <button id="apply-map-config">
+              <span data-lang="ko">맵 재생성</span>
+              <span data-lang="en">Regenerate Map</span>
+              <span data-lang="pt">Recriar Mapa</span>
+            </button>
+            <button id="clear-all-btn">
+              <span data-lang="ko">모든 배치 초기화</span>
+              <span data-lang="en">Clear All</span>
+              <span data-lang="pt">Limpar Tudo</span>
+            </button>
           </div>
 
           <!-- 팔레트 및 도구 모음 (기지 생성 & 메모 추가) -->
           <div class="toolbox-panel">
             <div class="palette-section">
-              <h3>기지 팔레트 (드래그하여 배치)</h3>
+              <h3>
+                <span data-lang="ko">기지 팔레트 (드래그하여 배치)</span>
+                <span data-lang="en">Base Palette (Drag to Place)</span>
+                <span data-lang="pt">Paleta de Bases (Arraste para Posicionar)</span>
+              </h3>
               <div class="palette-controls">
                 <input type="text" id="new-base-name" placeholder="기지 이름 (예: 1군 기지)">
                 <select id="new-base-color">
-                  <option value="#3498db">파랑</option>
-                  <option value="#e74c3c">빨강</option>
-                  <option value="#f1c40f">노랑</option>
-                  <option value="#ffffff" style="color:#333;">흰색</option>
+                  <option value="#3498db">파랑 / Blue / Azul</option>
+                  <option value="#e74c3c">빨강 / Red / Vermelho</option>
+                  <option value="#f1c40f">노랑 / Yellow / Amarelo</option>
+                  <option value="#ffffff" style="color:#333;">흰색 / White / Branco</option>
                 </select>
-                <button id="add-base-item">기지 생성</button>
+                <button id="add-base-item">
+                  <span data-lang="ko">기지 생성</span>
+                  <span data-lang="en">Create Base</span>
+                  <span data-lang="pt">Criar Base</span>
+                </button>
               </div>
               <div id="base-palette-list" class="item-list"></div>
             </div>
 
             <div class="palette-section">
-              <h3>메모 추가</h3>
+              <h3>
+                <span data-lang="ko">메모 추가</span>
+                <span data-lang="en">Add Memo</span>
+                <span data-lang="pt">Adicionar Nota</span>
+              </h3>
               <div class="palette-controls">
                 <input type="text" id="new-memo-text" placeholder="메모 내용 입력">
-                <button id="add-memo-item">메모 생성</button>
+                <button id="add-memo-item">
+                  <span data-lang="ko">메모 생성</span>
+                  <span data-lang="en">Create Memo</span>
+                  <span data-lang="pt">Criar Nota</span>
+                </button>
               </div>
               <div id="memo-palette-list" class="item-list"></div>
             </div>
@@ -868,208 +1696,543 @@
           </div>
         </div>
       </section>
+
       <!-- 영광의 원정 투력 정보 (한글 변환) -->
       <section id="castle" class="tab-content">
-        <h2>🏢 도시공성 TIP</h2>
-        <p class="guide-text" style="margin-bottom: 20px;">도시공성 승리를 위한 가이드입니다.</p>
+        <h2>
+          <span data-lang="ko">🏢 도시공성 TIP</span>
+          <span data-lang="en">🏢 City Siege Tips</span>
+          <span data-lang="pt">🏢 Dicas de Cerco à Cidade</span>
+        </h2>
+        <p class="guide-text" style="margin-bottom: 20px;">
+          <span data-lang="ko">도시공성 승리를 위한 가이드입니다.</span>
+          <span data-lang="en">A guide to winning City Siege battles.</span>
+          <span data-lang="pt">Guia para vencer batalhas de Cerco à Cidade.</span>
+        </p>
 
         <div class="guide-card"
           style="margin-bottom: 25px; background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">1. 사전 준비</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">1. 사전 준비</span>
+            <span data-lang="en">1. Preparation</span>
+            <span data-lang="pt">1. Preparação</span>
+          </h3>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>도시 미리보기</strong>
+            <strong>
+              <span data-lang="ko">도시 미리보기</span>
+              <span data-lang="en">City Preview</span>
+              <span data-lang="pt">Prévia da Cidade</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <img src="img/castle_mud.png" alt="" width="100%">
-            <li>도시 점령지의 머드는 총 17*17 칸, 중앙 도시는 7*7 칸을 지닙니다.</li>
-            <li>기본적인 전략으로 위와 같이 배치하여 적들의 도시 접근을 방지합니다.</li>
+            <li>
+              <span data-lang="ko">도시 점령지의 머드는 총 17*17 칸, 중앙 도시는 7*7 칸을 지닙니다.</span>
+              <span data-lang="en">City occupation mud spans 17x17 tiles, and the central city spans 7x7 tiles.</span>
+              <span data-lang="pt">A lama de ocupação da cidade tem 17x17 blocos e a cidade central tem 7x7 blocos.</span>
+            </li>
+            <li>
+              <span data-lang="ko">기본적인 전략으로 위와 같이 배치하여 적들의 도시 접근을 방지합니다.</span>
+              <span data-lang="en">Use standard positioning like this to block enemies from approaching the city.</span>
+              <span data-lang="pt">Posicione-se conforme a estratégia padrão para bloquear o acesso inimigo à cidade.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>공지사항 확인</strong>
+            <strong>
+              <span data-lang="ko">공지사항 확인</span>
+              <span data-lang="en">Check Announcements</span>
+              <span data-lang="pt">Confira os Avisos</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>사전 공지를 통해 시간과 좌표를 확인합니다.</li>
-            <li>가능한 동맹의 지원을 요청합니다. (자리점유 목적)</li>
-            <li>갑작스러운 일정 변동이 있을 수 있으니 상황에 따라 R4의 지시를 따르고 대응합니다.</li>
+            <li>
+              <span data-lang="ko">사전 공지를 통해 시간과 좌표를 확인합니다.</span>
+              <span data-lang="en">Check the schedule and coordinates from advance notices.</span>
+              <span data-lang="pt">Confira o horário e as coordenadas nos avisos prévios.</span>
+            </li>
+            <li>
+              <span data-lang="ko">가능한 동맹의 지원을 요청합니다. (자리점유 목적)</span>
+              <span data-lang="en">Request support from allies when possible (to secure positions).</span>
+              <span data-lang="pt">Peça apoio às alianças quando possível (para garantir posições).</span>
+            </li>
+            <li>
+              <span data-lang="ko">갑작스러운 일정 변동이 있을 수 있으니 상황에 따라 R4의 지시를 따르고 대응합니다.</span>
+              <span data-lang="en">Schedules can change suddenly, so follow R4 instructions and adapt to the situation.</span>
+              <span data-lang="pt">Os horários podem mudar de repente, então siga as instruções dos R4 e adapte-se.</span>
+            </li>
           </ul>
           <br>
         </div>
 
         <div class="guide-card"
           style="margin-bottom: 25px; background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">2. 머드 외곽 유저</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">2. 머드 외곽 유저</span>
+            <span data-lang="en">2. Players Outside the Mud</span>
+            <span data-lang="pt">2. Jogadores Fora da Lama</span>
+          </h3>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>도시 점령</strong>
+            <strong>
+              <span data-lang="ko">도시 점령</span>
+              <span data-lang="en">City Occupation</span>
+              <span data-lang="pt">Ocupação da Cidade</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>1군을 도시 점령에 투입합니다.</li>
-            <li>상대 연맹의 저항이 없는 경우(+시간 여유가 있는 경우) 최대한 많은 인원의 보상을 위해 도시 점령 후 바로 복귀합니다.</li>
+            <li>
+              <span data-lang="ko">1군을 도시 점령에 투입합니다.</span>
+              <span data-lang="en">Deploy Squad 1 to occupy the city.</span>
+              <span data-lang="pt">Envie o Esquadrão 1 para ocupar a cidade.</span>
+            </li>
+            <li>
+              <span data-lang="ko">상대 연맹의 저항이 없는 경우(+시간 여유가 있는 경우) 최대한 많은 인원의 보상을 위해 도시 점령 후 바로 복귀합니다.</span>
+              <span data-lang="en">If there is no enemy resistance (and time allows), recall right after occupying so more members can share the rewards.</span>
+              <span data-lang="pt">Se não houver resistência inimiga (e houver tempo), retorne logo após ocupar para que mais membros recebam recompensas.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>전투</strong>
+            <strong>
+              <span data-lang="ko">전투</span>
+              <span data-lang="en">Combat</span>
+              <span data-lang="pt">Combate</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>2군을 머드 내 공격 받는 아군에게 방어 지원합니다.</li>
-            <li>머드 내 상대 기지를 정찰/공격합니다.</li>
+            <li>
+              <span data-lang="ko">2군을 머드 내 공격 받는 아군에게 방어 지원합니다.</span>
+              <span data-lang="en">Reinforce allies under attack inside the mud with Squad 2.</span>
+              <span data-lang="pt">Reforce aliados sob ataque na lama usando o Esquadrão 2.</span>
+            </li>
+            <li>
+              <span data-lang="ko">머드 내 상대 기지를 정찰/공격합니다.</span>
+              <span data-lang="en">Scout and attack enemy bases inside the mud.</span>
+              <span data-lang="pt">Faça reconhecimento e ataque bases inimigas dentro da lama.</span>
+            </li>
           </ul>
         </div>
 
         <div class="guide-card"
           style="background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">3. 머드 진입 유저</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">3. 머드 진입 유저</span>
+            <span data-lang="en">3. Players Entering the Mud</span>
+            <span data-lang="pt">3. Jogadores na Lama</span>
+          </h3>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li><strong>실드(방패) 유지</strong>: 대결 주간이나 서버 침공 시 자원을 보호하기 위해 평소에 실드 아이템 사용을 생활화하세요.</li>
-            <li><strong>집결 공격 참여</strong>: 고렙 도시나 강력한 적을 상대할 때는 혼자 공격하기보다 연맹원들과 함께 집결(Rally)을 통해 피해를 최소화하고 승률을 높이세요.
+            <li>
+              <strong>
+                <span data-lang="ko">실드(방패) 유지</span>
+                <span data-lang="en">Keep Shields Up</span>
+                <span data-lang="pt">Manter Escudos Ativos</span>
+              </strong>
+              <span data-lang="ko">: 대결 주간이나 서버 침공 시 자원을 보호하기 위해 평소에 실드 아이템 사용을 생활화하세요.</span>
+              <span data-lang="en">: Make using shields a habit to protect resources during Duel weeks or server invasions.</span>
+              <span data-lang="pt">: Crie o hábito de usar escudos para proteger recursos em semanas de Duelo ou invasões de servidor.</span>
             </li>
-            <li><strong>병력 치료 및 가속</strong>: 대전 전후 손실된 병력은 연맹 헬프와 가속을 적극 활용해 빠르게 복구해야 합니다.</li>
+            <li>
+              <strong>
+                <span data-lang="ko">집결 공격 참여</span>
+                <span data-lang="en">Join Rally Attacks</span>
+                <span data-lang="pt">Participe de Agrupamentos (Rallies)</span>
+              </strong>
+              <span data-lang="ko">: 고렙 도시나 강력한 적을 상대할 때는 혼자 공격하기보다 연맹원들과 함께 집결(Rally)을 통해 피해를 최소화하고 승률을 높이세요.</span>
+              <span data-lang="en">: Against high-level cities or strong enemies, join alliance rallies instead of attacking solo to reduce losses and boost win rate.</span>
+              <span data-lang="pt">: Contra cidades de alto nível ou inimigos fortes, participe de rallies com a aliança em vez de atacar sozinho.</span>
+            </li>
+            <li>
+              <strong>
+                <span data-lang="ko">병력 치료 및 가속</span>
+                <span data-lang="en">Healing & Speedups</span>
+                <span data-lang="pt">Cura de Tropas e Aceleradores</span>
+              </strong>
+              <span data-lang="ko">: 대전 전후 손실된 병력은 연맹 헬프와 가속을 적극 활용해 빠르게 복구해야 합니다.</span>
+              <span data-lang="en">: Recover lost troops before and after battles quickly using alliance help and speedups.</span>
+              <span data-lang="pt">: Recupere tropas perdidas antes e depois das batalhas usando ajuda da aliança e aceleradores.</span>
+            </li>
           </ul>
         </div>
       </section>
 
       <section id="ddu" class="tab-content">
-        <h2>👊 뚜까맞개론</h2>
-        <p class="guide-text" style="margin-bottom: 20px;">많이 맞아본 사람이 잘 싸운다.</p>
+        <section id="ddu" class="tab-content">
+        <h2>
+          <span data-lang="ko">👊 뚜까맞개론</span>
+          <span data-lang="en">👊 Combat & Survival Tips</span>
+          <span data-lang="pt">👊 Dicas de Combate e Sobrevivência</span>
+        </h2>
+        <p class="guide-text" style="margin-bottom: 20px;">
+          <span data-lang="ko">많이 맞아본 사람이 잘 싸운다.</span>
+          <span data-lang="en">Those who take hits and learn fight best.</span>
+          <span data-lang="pt">Quem apanha e aprende luta melhor.</span>
+        </p>
 
         <div class="guide-card"
           style="margin-bottom: 25px; background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">1. 자세히 보아야 예쁘다 너도 그렇다.</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">1. 자세히 보아야 예쁘다 너도 그렇다.</span>
+            <span data-lang="en">1. Look Closely to See Clearly</span>
+            <span data-lang="pt">1. Olhe Bem Antes de Agir</span>
+          </h3>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>1-1. 정찰</strong>
+            <strong>
+              <span data-lang="ko">1-1. 정찰</span>
+              <span data-lang="en">1-1. Scouting</span>
+              <span data-lang="pt">1-1. Reconhecimento</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>정찰을 생활화 해라.</li>
-            <li>정찰을 통해 상대 부대의 투력, 군종, 세부정보 등을 확인 후 공격을 할 지, 방어를 할 지, 도망 갈 지 정해야한다.</li>
-            <li><strong>TIP💡 상대의 정찰이 올 때 빠르게 방벽 내 부대를 해제하여 상대의 공격을 유도할 수 있다.🎣</strong></li>
+            <li>
+              <span data-lang="ko">정찰을 생활화 해라.</span>
+              <span data-lang="en">Make scouting a regular habit.</span>
+              <span data-lang="pt">Faça do reconhecimento um hábito.</span>
+            </li>
+            <li>
+              <span data-lang="ko">정찰을 통해 상대 부대의 투력, 군종, 세부정보 등을 확인 후 공격을 할 지, 방어를 할 지, 도망 갈 지 정해야한다.</span>
+              <span data-lang="en">Scout to check enemy squad power, troop type, and details before deciding whether to attack, defend, or run.</span>
+              <span data-lang="pt">Faça reconhecimento para ver poder, tipo de tropa e detalhes antes de decidir entre atacar, defender ou fugir.</span>
+            </li>
+            <li>
+              <strong>
+                <span data-lang="ko">TIP💡 상대의 정찰이 올 때 빠르게 방벽 내 부대를 해제하여 상대의 공격을 유도할 수 있다.🎣</span>
+                <span data-lang="en">TIP 💡 When an enemy scout arrives, quickly removing wall defenders can bait them into attacking. 🎣</span>
+                <span data-lang="pt">DICA 💡 Quando chegar reconhecimento inimigo, tirar tropas da muralha pode atrair o ataque deles. 🎣</span>
+              </strong>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>1-2. 총 영웅 투력 확인</strong>
+            <strong>
+              <span data-lang="ko">1-2. 총 영웅 투력 확인</span>
+              <span data-lang="en">1-2. Check Total Hero Power</span>
+              <span data-lang="pt">1-2. Confira o Poder Total de Heróis</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>컨텐츠 혹은 쟁 전 상대 서버의 총영투를 확인한다.</li>
-            <li>본인보다 강한자와 약한자를 미리 판별하여 전투를 어느정도 예측하고 싸울 지 결정.</li>
-            <li><strong>TIP💡총 영웅투력과 함께 최고 전투력 영웅도 함께 확인하면 상대의 군종 파악에 도움이된다.</strong></li>
+            <li>
+              <span data-lang="ko">컨텐츠 혹은 쟁 전 상대 서버의 총영투를 확인한다.</span>
+              <span data-lang="en">Check opponent servers' total hero power before events or wars.</span>
+              <span data-lang="pt">Confira o poder total de heróis do servidor inimigo antes de eventos ou guerras.</span>
+            </li>
+            <li>
+              <span data-lang="ko">본인보다 강한자와 약한자를 미리 판별하여 전투를 어느정도 예측하고 싸울 지 결정.</span>
+              <span data-lang="en">Identify who is stronger or weaker than you in advance so you can gauge fights and decide when to engage.</span>
+              <span data-lang="pt">Identifique quem é mais forte ou mais fraco que você para prever lutas e decidir quando combater.</span>
+            </li>
+            <li>
+              <strong>
+                <span data-lang="ko">TIP💡총 영웅투력과 함께 최고 전투력 영웅도 함께 확인하면 상대의 군종 파악에 도움이된다.</span>
+                <span data-lang="en">TIP 💡 Checking the enemy's top hero power alongside total hero power helps identify their main troop type.</span>
+                <span data-lang="pt">DICA 💡 Ver o herói mais forte junto do poder total ajuda a identificar o tipo de tropa do inimigo.</span>
+              </strong>
+            </li>
           </ul>
           <br>
-          <h3 style="color: skyblue">결론! 충분한 정보 수집 후 전투</h3>
+          <h3 style="color: skyblue">
+            <span data-lang="ko">결론! 충분한 정보 수집 후 전투</span>
+            <span data-lang="en">Bottom Line! Gather enough intel before fighting.</span>
+            <span data-lang="pt">Resumo! Colete informações suficientes antes de lutar.</span>
+          </h3>
         </div>
 
         <div class="guide-card"
           style="position: relative; overflow: hidden; margin-top: 25px; background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
 
-          <!-- 배경용 흐린 이미지 -->
-          <!-- <div
-            style="position: absolute; top: 10%; right: 10%; width: 80%; height: 80%; background-image: url('img/1840d2387af56d02e.jpg'); background-size: contain; background-repeat: no-repeat; background-position: center; opacity: 0.3; filter: blur(3px); z-index: 1;">
-          </div> -->
-
           <!-- 콘텐츠 영역 -->
           <div style="position: relative; z-index: 2;">
-            <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">2. 태양으로부터 도망가는거라고</h3>
+            <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+              <span data-lang="ko">2. 태양으로부터 도망가는거라고</span>
+              <span data-lang="en">2. Running from the Sun</span>
+              <span data-lang="pt">2. Fugindo do Sol</span>
+            </h3>
             <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-              <strong>2-1. 도망쳐</strong>
+              <strong>
+                <span data-lang="ko">2-1. 도망쳐</span>
+                <span data-lang="en">2-1. Run Away</span>
+                <span data-lang="pt">2-1. Fuja</span>
+              </strong>
             </p>
             <img src="img/1840d2387af56d02e.jpg" alt="" style="right: 10%; width: 80%; height: 80%">
             <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-              <li>버스터데이 혹은 컨텐츠 중 상대방 기지가 옆으로 워프를 할 때 무서워서 바로 연맹집결이동 혹은 랜덤기지이동을 사용한 경험이 있을 것이다.</li>
-              <li>하지만 조금만 침착함을 유지하고 내가 해야할 일이 무엇인지 고려해보자.</li>
-              <li><strong>①워프 타는 상대방 기지 눌러보기</strong><br>눌렀을 때 바로 확인 가능한 것은 이름과 총전투력이다.<br>이를 먼저 확인하고 유명인사다? 바로
-                도망.<br>얘는 전투력이 나랑 비슷하더나
-                낮다? 일단 한 대 정도는 맞아보는 것이 좋다.</li>
-              <li><strong>②직업 스킬 여부</strong><br>전쟁리더의 경우 하루 몇 회 제한으로 부대가 기지 밖에 있어도 기지 이동이 가능하다.<br>그래서 그냥 고래를 만나면 무작위이동
-                써 도망가면
-                그만.<br>하지만, 엔지니어의 경우 부대가 밖에 나가있을 때 상대 고래가 옆에 등장한다면 그냥 맞아야한다.<br>이럴 때 빠르게 도망갈 수 있는 방법은?<br>타 서버에 있을 때
-                연맹집결지 이동권을 사용하면 자동으로 돌아가기 기능이 사용되기 때문에 가능하다.<br>하지만 연맹집결지 이동권이 없거나 우리 서버에서 전투를 하는 중이었다면 빠르게 서버 간 이동 창을
-                찾아 들어가 아무데나 눌러 도망가자!</li>
-              <li><strong>③방어 확인</strong><br>평소 방어를 모두 빼 놓는 상태라면, 도망 갈 준비가 되어있지 않은 자다.<br>방어는 공격에 비해 압도적으로 유리하다. 이는 뒤에서
-                다룰 예정.<br> 그래서 최대한 방어를 할 수 있는 준비는 되어있어야한다.<br>최소 1군 방어, 최대 1-3군 방어. 4군 방어는 그냥 적에게 먹이를 주는 것.</li>
-              <li><strong>TIP💡 그런거 없다. 빨리 도망가라</strong></li>
+              <li>
+                <span data-lang="ko">버스터데이 혹은 컨텐츠 중 상대방 기지가 옆으로 워프를 할 때 무서워서 바로 연맹집결이동 혹은 랜덤기지이동을 사용한 경험이 있을 것이다.</span>
+                <span data-lang="en">During Buster Day or events, you've probably panicked and used an Alliance Rally Teleport or Random Teleport the moment an enemy base warped next to you.</span>
+                <span data-lang="pt">Durante o Dia do Extermínio ou eventos, você já deve ter se assustado e usado Teleporte de Agrupamento ou Aleatório quando um inimigo surgiu ao lado.</span>
+              </li>
+              <li>
+                <span data-lang="ko">하지만 조금만 침착함을 유지하고 내가 해야할 일이 무엇인지 고려해보자.</span>
+                <span data-lang="en">Take a brief moment to stay calm and think through what you should actually do.</span>
+                <span data-lang="pt">Mantenha a calma por um instante e avalie o que você realmente precisa fazer.</span>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">①워프 타는 상대방 기지 눌러보기</span>
+                  <span data-lang="en">① Tap the warping enemy base</span>
+                  <span data-lang="pt">① Toque na base inimiga que chegou</span>
+                </strong><br>
+                <span data-lang="ko">눌렀을 때 바로 확인 가능한 것은 이름과 총전투력이다.<br>이를 먼저 확인하고 유명인사다? 바로 도망.<br>얘는 전투력이 나랑 비슷하더나 낮다? 일단 한 대 정도는 맞아보는 것이 좋다.</span>
+                <span data-lang="en">Tapping it immediately shows their name and total power.<br>Check that first—if they're a known heavy hitter, run right away.<br>If their power is similar to or lower than yours, taking a hit or two to test the waters isn't a bad idea.</span>
+                <span data-lang="pt">Ao tocar, você vê imediatamente o nome e o poder total.<br>Veja isso primeiro: se for nome conhecido, fuja na hora.<br>Se o poder for parecido ou menor que o seu, vale aguentar um golpe para avaliar.</span>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">②직업 스킬 여부</span>
+                  <span data-lang="en">② Check profession skills</span>
+                  <span data-lang="pt">② Verifique habilidades de profissão</span>
+                </strong><br>
+                <span data-lang="ko">전쟁리더의 경우 하루 몇 회 제한으로 부대가 기지 밖에 있어도 기지 이동이 가능하다.<br>그래서 그냥 고래를 만나면 무작위이동 써 도망가면 그만.<br>하지만, 엔지니어의 경우 부대가 밖에 나가있을 때 상대 고래가 옆에 등장한다면 그냥 맞아야한다.<br>이럴 때 빠르게 도망갈 수 있는 방법은?<br>타 서버에 있을 때 연맹집결지 이동권을 사용하면 자동으로 돌아가기 기능이 사용되기 때문에 가능하다.<br>하지만 연맹집결지 이동권이 없거나 우리 서버에서 전투를 하는 중이었다면 빠르게 서버 간 이동 창을 찾아 들어가 아무데나 눌러 도망가자!</span>
+                <span data-lang="en">War Leaders can teleport a limited number of times per day even with squads outside their base, so against a whale you can just Random Teleport away.<br>Engineers, however, are stuck taking the hit if squads are out when a whale ports next to them.<br>How can you escape fast in that spot?<br>If you're in another server, using an Alliance Rally Teleport automatically recalls your marches.<br>If you don't have one or are fighting in your home server, quickly open the Cross-Server Teleport menu and tap anywhere to get out!</span>
+                <span data-lang="pt">Líderes de Guerra podem teleportar um número limitado de vezes ao dia mesmo com tropas fora, então contra baleias basta usar Teleporte Aleatório.<br>Já Engenheiros acabam apanhando se tiverem tropas fora quando uma baleia chega.<br>Como fugir rápido nessa situação?<br>Em outro servidor, usar Teleporte de Agrupamento da Aliança traz as tropas de volta automaticamente.<br>Sem isso ou no seu próprio servidor, abra rápido o Teleporte entre Servidores e toque em qualquer lugar para escapar!</span>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">③방어 확인</span>
+                  <span data-lang="en">③ Check your defense</span>
+                  <span data-lang="pt">③ Confira sua defesa</span>
+                </strong><br>
+                <span data-lang="ko">평소 방어를 모두 빼 놓는 상태라면, 도망 갈 준비가 되어있지 않은 자다.<br>방어는 공격에 비해 압도적으로 유리하다. 이는 뒤에서 다룰 예정.<br>그래서 최대한 방어를 할 수 있는 준비는 되어있어야한다.<br>최소 1군 방어, 최대 1-3군 방어. 4군 방어는 그냥 적에게 먹이를 주는 것.</span>
+                <span data-lang="en">If you leave all defense squads empty all the time, you aren't ready to handle sudden fights.<br>Defense has a major advantage over attacking (we'll cover why shortly), so be prepared to defend.<br>Set at least Squad 1 on defense, up to Squads 1–3; leaving Squad 4 to defend just feeds points to the enemy.</span>
+                <span data-lang="pt">Se você deixa todas as tropas fora da defesa o tempo todo, não está preparado.<br>Defender é bem mais vantajoso que atacar (veremos isso adiante), então esteja pronto.<br>Deixe ao menos o Esquadrão 1 na defesa, até os Esquadrões 1–3; colocar o 4º é só dar pontos de graça ao inimigo.</span>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">TIP💡 그런거 없다. 빨리 도망가라</span>
+                  <span data-lang="en">TIP 💡 Forget all that—just run fast!</span>
+                  <span data-lang="pt">DICA 💡 Esqueça tudo isso e fuja logo!</span>
+                </strong>
+              </li>
             </ul>
             <br>
             <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-              <strong>2-2. 맞서 싸워</strong>
+              <strong>
+                <span data-lang="ko">2-2. 맞서 싸워</span>
+                <span data-lang="en">2-2. Fight Back</span>
+                <span data-lang="pt">2-2. Lute de Volta</span>
+              </strong>
             </p>
             <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-              <li>나보다 강한 사람이 나를 공격 올 때 화가 나면 나도 때리고 싶다. 방법은 총 세가지이다.</li>
-              <li><strong>상대보다 강해지면 된다.</strong><br>단점. 돈이 많이 든다, 시간이 소요된다.</li>
-              <li><strong>친구에게 대신 때려달라 한다.</strong><br>단점. 친구가 쎄야한다.</li>
-              <li><strong>1군이 나가있는 틈에 나의 최고전력으로 때린다.</strong><br>단점. 나의 최고 전력이 상대에게 간지러운 수준이라면 많이 부끄럽다.</li>
-              <li><strong>TIP💡 상대가 아무리 강해도 피해가 없는 것은 아닙니다. 두려워하지 마세요.</strong></li>
+              <li>
+                <span data-lang="ko">나보다 강한 사람이 나를 공격 올 때 화가 나면 나도 때리고 싶다. 방법은 총 세가지이다.</span>
+                <span data-lang="en">When someone stronger attacks you and you want to hit back, there are three main ways:</span>
+                <span data-lang="pt">Quando alguém mais forte ataca você e dá vontade de revidar, há três caminhos:</span>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">상대보다 강해지면 된다.</span>
+                  <span data-lang="en">Become stronger than them.</span>
+                  <span data-lang="pt">Fique mais forte que o oponente.</span>
+                </strong><br>
+                <span data-lang="ko">단점. 돈이 많이 든다, 시간이 소요된다.</span>
+                <span data-lang="en">Cons: Expensive and takes time.</span>
+                <span data-lang="pt">Desvantagem: custa caro e leva tempo.</span>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">친구에게 대신 때려달라 한다.</span>
+                  <span data-lang="en">Ask a strong friend/ally to hit them for you.</span>
+                  <span data-lang="pt">Peça para um amigo forte bater por você.</span>
+                </strong><br>
+                <span data-lang="ko">단점. 친구가 쎄야한다.</span>
+                <span data-lang="en">Cons: Requires a strong friend.</span>
+                <span data-lang="pt">Desvantagem: o amigo precisa ser forte.</span>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">1군이 나가있는 틈에 나의 최고전력으로 때린다.</span>
+                  <span data-lang="en">Hit them with your strongest squad while their Squad 1 is out.</span>
+                  <span data-lang="pt">Ataque com seu poder máximo enquanto o Esquadrão 1 deles estiver fora.</span>
+                </strong><br>
+                <span data-lang="ko">단점. 나의 최고 전력이 상대에게 간지러운 수준이라면 많이 부끄럽다.</span>
+                <span data-lang="en">Cons: A bit embarrassing if your best squad barely tickles them.</span>
+                <span data-lang="pt">Desvantagem: pode ser constrangedor se seu ataque só fizer cócegas neles.</span>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">TIP💡 상대가 아무리 강해도 피해가 없는 것은 아닙니다. 두려워하지 마세요.</span>
+                  <span data-lang="en">TIP 💡 No matter how strong an opponent is, they aren't completely immune to damage—don't be afraid.</span>
+                  <span data-lang="pt">DICA 💡 Por mais forte que o inimigo seja, ele não sai ileso — não tenha medo.</span>
+                </strong>
+              </li>
             </ul>
           </div>
           <br>
-          <h3 style="color: skyblue">결론! 빠른 판단으로 도망갈지, 최소 피해로 전투할지 선택</h3>
+          <h3 style="color: skyblue">
+            <span data-lang="ko">결론! 빠른 판단으로 도망갈지, 최소 피해로 전투할지 선택</span>
+            <span data-lang="en">Bottom Line! Decide quickly whether to run or fight with minimal losses.</span>
+            <span data-lang="pt">Resumo! Decida rápido entre fugir ou lutar com o mínimo de perdas.</span>
+          </h3>
         </div>
 
         <div class="guide-card"
           style="position: relative; overflow: hidden; margin-top: 25px; background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
 
-          <!-- 배경용 흐린 이미지 -->
-          <!-- <div
-            style="position: absolute; bottom: 5%; right: 5%; width: 20%; height: 20%; background-image: url('img/7d041ae44b0a96b815f940161fe82040.png'); background-size: contain; background-repeat: no-repeat; background-position: center; opacity: 1;  z-index: 1;">
-          </div> -->
-
           <!-- 콘텐츠 영역 -->
           <div style="position: relative; z-index: 2;">
-            <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">3. 안아파</h3>
+            <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+              <span data-lang="ko">3. 안아파</span>
+              <span data-lang="en">3. Doesn't Hurt</span>
+              <span data-lang="pt">3. Não Dói</span>
+            </h3>
             <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-              <strong>3-1. 아프면 병원을 가</strong>
+              <strong>
+                <span data-lang="ko">3-1. 아프면 병원을 가</span>
+                <span data-lang="en">3-1. Go to the Hospital When Hurt</span>
+                <span data-lang="pt">3-1. Vá ao Hospital se Machucar</span>
+              </strong>
             </p>
             <img src="img/7d041ae44b0a96b815f940161fe82040.png" alt="" style="right: 10%; width: 80%; height: 80%">
             <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-              <li>전투 중 한번에 8000 10000 kill 했을 때 쾌감은 이루 말할 수 없다. 이 kill이 곧 나의 점수가 되니.<br>하지만 우리는 점수만 중요한 것이 아니다. 나의 병력은
-                소중하니까.</li>
-              <li>전투에서 가장 중요한 것이 무엇인지 먼저 파악해야한다.</li>
-              <li><strong>VS, 서버전 등 점수가 소중해</strong><br>상대방에게 점수를 최대한 주지 않기 위해 나의 방어 부대를 모두 빼는 경우가 있다.<br>하지만 항상 전투는
-                상대적인 것.<br>나의 부대방어 해제가 어쩌면 나보다 약한 사람에게 점수를 주는 행위가 될 수 있다.
-              <li><strong>병력은 소중해</strong><br>한참 싸우다가 병력도 없고, 병원은 꽉차고, 가속도 다 쓰고 난감한 경험이 있다.<br>언제 이렇게 병력이 없어졌지? 하는 것이
-                아니라 그 이유를 살펴보자.<br>전투보고서를 자주 확인하는 사람이라면 유닛즉사. 라는 것을 본 적이 있다.<br>유닛 즉사는 말 그대로 유닛이 소멸하는 것으로(응급센터 제외) kill
-                유닛 숫자 중 일부 비율이 병원이 아닌 즉사한다.<br>병원에 들어갈 경우 치료해 다시 연병장으로 들어갈 수 있지만, 즉사는 다르다. 완전 소멸이다.<br>근데 여기서, 공격을 했을 때
-                유닛즉사 비율이 앞도적으로 높다는 것을 확인할 수 있다.<br>아무리 상대가 강하더라고 공격을 하면 즉사율이 더 높아 부담이 될 수 밖에 없다는 말이다.<br>따라서 점수를 위한 공격은
-                좋지만, 약한 상대라도 지나친 공격은 나의 연병장을 텅텅 비게 할 수 있다.</li>
-              <li><strong>TIP💡 병원 치료를 할 때 1시간 소요 정도로 맞춰 놓으면 연맹지원을 통해 빠른 병력 치료가 가능하다.</strong></li>
-              <li><strong>TIP💡 병원 수용량이 7~80% 정도가 된다면 병원 수용 초과 유닛이 즉사하는 사태를 방지하기 위해 가속을 통한 즉시치료를 추천한다.</strong></li>
-              <li><strong>TIP💡 전쟁리더의 응급치료(5000명)는 전투 중 빠른 병원 수용량 비우기에 매우 유용하다.</strong></li>
+              <li>
+                <span data-lang="ko">전투 중 한번에 8000 10000 kill 했을 때 쾌감은 이루 말할 수 없다. 이 kill이 곧 나의 점수가 되니.<br>하지만 우리는 점수만 중요한 것이 아니다. 나의 병력은 소중하니까.</span>
+                <span data-lang="en">Getting 8,000–10,000 kills in a single clash feels great, since kills translate into points.<br>Still, points aren't everything—your troops are precious too.</span>
+                <span data-lang="pt">Fazer 8.000 ou 10.000 abates de uma vez é ótimo, pois viram pontos.<br>Mas pontos não são tudo: suas tropas são valiosas.</span>
+              </li>
+              <li>
+                <span data-lang="ko">전투에서 가장 중요한 것이 무엇인지 먼저 파악해야한다.</span>
+                <span data-lang="en">First, understand what matters most in a given fight.</span>
+                <span data-lang="pt">Primeiro, entenda o que é mais importante em cada batalha.</span>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">VS, 서버전 등 점수가 소중해</span>
+                  <span data-lang="en">Points matter in VS Duel & Capitol War</span>
+                  <span data-lang="pt">Pontos importam no Duelo VS e na Guerra</span>
+                </strong><br>
+                <span data-lang="ko">상대방에게 점수를 최대한 주지 않기 위해 나의 방어 부대를 모두 빼는 경우가 있다.<br>하지만 항상 전투는 상대적인 것.<br>나의 부대방어 해제가 어쩌면 나보다 약한 사람에게 점수를 주는 행위가 될 수 있다.</span>
+                <span data-lang="en">Some players pull all defense squads to avoid giving points to enemies.<br>However, combat is always relative—emptying your defense can end up handing easy points to weaker attackers too.</span>
+                <span data-lang="pt">Alguns tiram toda a defesa para não dar pontos ao inimigo.<br>Mas o combate é relativo: deixar a defesa vazia pode dar pontos fáceis até para quem é mais fraco que você.</span>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">병력은 소중해</span>
+                  <span data-lang="en">Protect your troops</span>
+                  <span data-lang="pt">Suas tropas são valiosas</span>
+                </strong><br>
+                <span data-lang="ko">한참 싸우다가 병력도 없고, 병원은 꽉차고, 가속도 다 쓰고 난감한 경험이 있다.<br>언제 이렇게 병력이 없어졌지? 하는 것이 아니라 그 이유를 살펴보자.<br>전투보고서를 자주 확인하는 사람이라면 유닛즉사. 라는 것을 본 적이 있다.<br>유닛 즉사는 말 그대로 유닛이 소멸하는 것으로(응급센터 제외) kill 유닛 숫자 중 일부 비율이 병원이 아닌 즉사한다.<br>병원에 들어갈 경우 치료해 다시 연병장으로 들어갈 수 있지만, 즉사는 다르다. 완전 소멸이다.<br>근데 여기서, 공격을 했을 때 유닛즉사 비율이 앞도적으로 높다는 것을 확인할 수 있다.<br>아무리 상대가 강하더라고 공격을 하면 즉사율이 더 높아 부담이 될 수 밖에 없다는 말이다.<br>따라서 점수를 위한 공격은 좋지만, 약한 상대라도 지나친 공격은 나의 연병장을 텅텅 비게 할 수 있다.</span>
+                <span data-lang="en">Many players have been stuck mid-fight with no troops left, full hospitals, and no speedups.<br>Instead of wondering where they went, look at battle reports for instant losses (unit deaths).<br>Unlike wounded troops that heal back to your drill grounds, instant deaths are permanently lost (aside from emergency center capacity).<br>Attacking generally causes a much higher ratio of instant deaths than defending.<br>Hitting for points is fine, but over-attacking—even weaker targets—can empty your drill grounds fast.</span>
+                <span data-lang="pt">Muita gente já ficou sem tropas, com hospital cheio e sem aceleradores no meio da luta.<br>Olhe os relatórios de batalha para entender as perdas diretas.<br>Tropas feridas voltam ao quartel após a cura, mas perdas diretas somem de vez (salvo o centro de emergência).<br>Atacar costuma gerar uma taxa bem maior de perdas diretas do que defender.<br>Atacar por pontos é válido, mas exagerar — mesmo contra alvos mais fracos — pode esvaziar seu quartel.</span>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">TIP💡 병원 치료를 할 때 1시간 소요 정도로 맞춰 놓으면 연맹지원을 통해 빠른 병력 치료가 가능하다.</span>
+                  <span data-lang="en">TIP 💡 Queuing hospital heals around ~1 hour lets alliance helps speed them up quickly.</span>
+                  <span data-lang="pt">DICA 💡 Ajustar curas para cerca de 1 hora ajuda a acelerar mais rápido com a ajuda da aliança.</span>
+                </strong>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">TIP💡 병원 수용량이 7~80% 정도가 된다면 병원 수용 초과 유닛이 즉사하는 사태를 방지하기 위해 가속을 통한 즉시치료를 추천한다.</span>
+                  <span data-lang="en">TIP 💡 Once hospital capacity hits ~70–80%, use speedups to heal immediately so overflow doesn't cause extra losses.</span>
+                  <span data-lang="pt">DICA 💡 Quando o hospital atingir ~70–80%, use aceleradores para curar logo e evitar lotação.</span>
+                </strong>
+              </li>
+              <li>
+                <strong>
+                  <span data-lang="ko">TIP💡 전쟁리더의 응급치료(5000명)는 전투 중 빠른 병원 수용량 비우기에 매우 유용하다.</span>
+                  <span data-lang="en">TIP 💡 War Leader's Emergency Treatment (5,000 troops) is great for freeing up hospital space mid-battle.</span>
+                  <span data-lang="pt">DICA 💡 O Tratamento de Emergência do Líder de Guerra (5.000 tropas) ajuda muito a liberar espaço no hospital.</span>
+                </strong>
+              </li>
             </ul>
             <br>
             <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-              <strong>3-2. 아프니까 청춘이다.</strong>
+              <strong>
+                <span data-lang="ko">3-2. 아프니까 청춘이다.</span>
+                <span data-lang="en">3-2. Growing Pains of Battle</span>
+                <span data-lang="pt">3-2. A Dor Faz Parte da Jornada</span>
+              </strong>
             </p>
             <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-              <li>병원? 치료하면 된다.</li>
-              <li>병력? 만들면 된다.</li>
-              <li>자원? 생산하면 된다.</li>
-              <li>가속? 모으면 된다.</li>
-              <li>다이아? 다시 생긴다.</li>
-              <li>컨텐츠 보상? 다음에 또 있다.</li>
-              <li>하지만 <strong>추억</strong>은 다시 돌아오지 않는다.<br>내가 한대 더 맞는 동안 우리 연맹원들이 점령을 해줄 것이다.<br>내가 한대 더 맞는 동안 다른 적을 섬멸할 것이다.<br>내가 한대 더 맞는 동안 더 많은 정보를 얻을 것이다.<br>모든 아픔에는 이유가 있다.</li>
+              <li>
+                <span data-lang="ko">병원? 치료하면 된다.</span>
+                <span data-lang="en">Hospital? You can heal them.</span>
+                <span data-lang="pt">Hospital? Dá para curar.</span>
+              </li>
+              <li>
+                <span data-lang="ko">병력? 만들면 된다.</span>
+                <span data-lang="en">Troops? You can train more.</span>
+                <span data-lang="pt">Tropas? Dá para treinar de novo.</span>
+              </li>
+              <li>
+                <span data-lang="ko">자원? 생산하면 된다.</span>
+                <span data-lang="en">Resources? You can gather/produce more.</span>
+                <span data-lang="pt">Recursos? Dá para produzir e coletar.</span>
+              </li>
+              <li>
+                <span data-lang="ko">가속? 모으면 된다.</span>
+                <span data-lang="en">Speedups? You can save more.</span>
+                <span data-lang="pt">Aceleradores? Dá para acumular de novo.</span>
+              </li>
+              <li>
+                <span data-lang="ko">다이아? 다시 생긴다.</span>
+                <span data-lang="en">Diamonds? They come back.</span>
+                <span data-lang="pt">Diamantes? Voltam com o tempo.</span>
+              </li>
+              <li>
+                <span data-lang="ko">컨텐츠 보상? 다음에 또 있다.</span>
+                <span data-lang="en">Event rewards? There will be another event.</span>
+                <span data-lang="pt">Recompensas de evento? Haverá outras.</span>
+              </li>
+              <li>
+                <span data-lang="ko">하지만 <strong>추억</strong>은 다시 돌아오지 않는다.<br>내가 한대 더 맞는 동안 우리 연맹원들이 점령을 해줄 것이다.<br>내가 한대 더 맞는 동안 다른 적을 섬멸할 것이다.<br>내가 한대 더 맞는 동안 더 많은 정보를 얻을 것이다.<br>모든 아픔에는 이유가 있다.</span>
+                <span data-lang="en">However, <strong>memories</strong> don't come back.<br>While you take one more hit, your alliance mates can secure captures.<br>While you take one more hit, allies can wipe out other targets.<br>While you take one more hit, you gather more intel.<br>Every hit has a reason.</span>
+                <span data-lang="pt">Mas as <strong>memórias</strong> não voltam.<br>Enquanto você aguenta mais um golpe, aliados podem garantir ocupações.<br>Enquanto você aguenta mais um golpe, aliados podem eliminar outros alvos.<br>Enquanto você aguenta mais um golpe, você coleta mais informações.<br>Todo impacto tem um propósito.</span>
+              </li>
             </ul>
           </div>
           <br>
-          <h3 style="color: skyblue">결론! 방어는 선택이 아닌 필수. 부대 방어를 유동적으로 변경해라.</h3>
+          <h3 style="color: skyblue">
+            <span data-lang="ko">결론! 방어는 선택이 아닌 필수. 부대 방어를 유동적으로 변경해라.</span>
+            <span data-lang="en">Bottom Line! Defense isn't optional—adjust your defensive squads flexibly.</span>
+            <span data-lang="pt">Resumo! Defesa não é opcional — ajuste seus esquadrões defensivos com flexibilidade.</span>
+          </h3>
         </div>
       </section>
+
       <!-- 배치 -->
       <section id="squad" class="tab-content">
-        <h2>🏁 추천 영웅 배치</h2>
-        <p class="guide-text" style="margin-bottom: 20px;">영웅 배치와 스쿼드 구성 설명</p>
+        <h2>
+          <span data-lang="ko">🏁 추천 영웅 배치</span>
+          <span data-lang="en">🏁 Recommended Squad Lineups</span>
+          <span data-lang="pt">🏁 Formações de Esquadrão Recomendadas</span>
+        </h2>
+        <p class="guide-text" style="margin-bottom: 20px;">
+          <span data-lang="ko">영웅 배치와 스쿼드 구성 설명</span>
+          <span data-lang="en">Hero positioning and squad composition guide</span>
+          <span data-lang="pt">Guia de posicionamento de heróis e formação de esquadrão</span>
+        </p>
 
         <div class="guide-card"
           style="margin-bottom: 25px; background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">배치의 이해</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">배치의 이해</span>
+            <span data-lang="en">Understanding Positioning</span>
+            <span data-lang="pt">Entendendo o Posicionamento</span>
+          </h3>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>포지션</strong>
+            <strong>
+              <span data-lang="ko">포지션</span>
+              <span data-lang="en">Positions</span>
+              <span data-lang="pt">Posições</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>각 포지션은 영웅의 스킬에 따라 효과를 극대화시킬 수 있습니다.</li>
+            <li>
+              <span data-lang="ko">각 포지션은 영웅의 스킬에 따라 효과를 극대화시킬 수 있습니다.</span>
+              <span data-lang="en">Each position can maximize effectiveness depending on the hero's skills.</span>
+              <span data-lang="pt">Cada posição pode maximizar o efeito conforme as habilidades do herói.</span>
+            </li>
             <li></li>
             <li></li>
             <li></li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>탱커</strong>
+            <strong>
+              <span data-lang="ko">탱커</span>
+              <span data-lang="en">Tanks</span>
+              <span data-lang="pt">Tanques</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
             <li></li>
@@ -1078,7 +2241,11 @@
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>딜러</strong>
+            <strong>
+              <span data-lang="ko">딜러</span>
+              <span data-lang="en">Damage Dealers (DPS)</span>
+              <span data-lang="pt">Causadores de Dano (DPS)</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
             <li></li>
@@ -1087,7 +2254,11 @@
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>버프</strong>
+            <strong>
+              <span data-lang="ko">버프</span>
+              <span data-lang="en">Buffers / Support</span>
+              <span data-lang="pt">Suporte / Buffs</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
             <li></li>
@@ -1101,66 +2272,158 @@
         <!-- 2. 영웅 배치 및 덱 구성 -->
         <div class="guide-card"
           style="margin-bottom: 25px; background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">탱크</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">탱크</span>
+            <span data-lang="en">Tank</span>
+            <span data-lang="pt">Tanque</span>
+          </h3>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>기본 배치</strong>
+            <strong>
+              <span data-lang="ko">기본 배치</span>
+              <span data-lang="en">Standard Lineup</span>
+              <span data-lang="pt">Formação Padrão</span>
+            </strong>
           </p>
           <img src="img/tank.png" alt="">
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>기본 UR 탱크유닛을 모두 활용한 덱</li>
-            <li>가장 기본적인 덱으로, 라스트워 탱크 특성 상 가장 먼저 덱을 완성할 수 있어 구성이 쉽다.</li>
-            <li>킴벌리의 마법딜이 주 딜링으로, 전속무기 후 높은 공생방을 활용한 앞 킴벌리 등을 사용하기도 한다.</li>
-            <li>무·소과금 유저들의 경우 비교적 올리기 어려운 스테이트먼 대신 메이슨을, 윌리엄스 대신 스칼렛을 사용하기도 한다.</li>
+            <li>
+              <span data-lang="ko">기본 UR 탱크유닛을 모두 활용한 덱</span>
+              <span data-lang="en">Squad built using core UR Tank heroes.</span>
+              <span data-lang="pt">Esquadrão montado com os heróis UR de Tanque principais.</span>
+            </li>
+            <li>
+              <span data-lang="ko">가장 기본적인 덱으로, 라스트워 탱크 특성 상 가장 먼저 덱을 완성할 수 있어 구성이 쉽다.</span>
+              <span data-lang="en">The most standard lineup and usually the easiest to complete first in Last War.</span>
+              <span data-lang="pt">A formação mais básica e geralmente a mais fácil de fechar primeiro no Last War.</span>
+            </li>
+            <li>
+              <span data-lang="ko">킴벌리의 마법딜이 주 딜링으로, 전속무기 후 높은 공생방을 활용한 앞 킴벌리 등을 사용하기도 한다.</span>
+              <span data-lang="en">Kimberly's magic damage leads the output, and front-line Kimberly is also used once her exclusive weapon and stats are high.</span>
+              <span data-lang="pt">O dano mágico de Kimberly é o foco principal, e Kimberly na linha de frente também é usada após arma exclusiva e bons atributos.</span>
+            </li>
+            <li>
+              <span data-lang="ko">무·소과금 유저들의 경우 비교적 올리기 어려운 스테이트먼 대신 메이슨을, 윌리엄스 대신 스칼렛을 사용하기도 한다.</span>
+              <span data-lang="en">F2P and low spenders often substitute Mason for Stetmann and Scarlett for Williams since they are easier to star up.</span>
+              <span data-lang="pt">Jogadores F2P ou de baixo gasto costumam usar Mason no lugar de Stetmann e Scarlett no lugar de Williams.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>4탱 1비(루시우스)</strong>
+            <strong>
+              <span data-lang="ko">4탱 1비(루시우스)</span>
+              <span data-lang="en">4 Tank 1 Aircraft (Lucius)</span>
+              <span data-lang="pt">4 Tanque 1 Aeronave (Lucius)</span>
+            </strong>
           </p>
           <img src="img/4tank_1ru.png" alt="">
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>5탱크에서 스테이트먼 대신 루시우스를 넣은 덱</li>
-            <li>위 캡처와 같이 비슷한 투력의 비행기 중심의 덱은 상성상 이기기 힘드나 루시우스의 마법딜 감소 스킬로 인해 앞 킴벌리의 탱킹과 딜링이 동시에 가능해 승리한 것을 볼 수 있다.</li>
-            <li>충분한 장비와 스킬레벨이 갖춰진 경우 추천한다.</li>
-            <li>단점 : 물리 딜러인 스위프트 중심의 미사일덱에는 다소 약해질 수 있다.</li>
+            <li>
+              <span data-lang="ko">5탱크에서 스테이트먼 대신 루시우스를 넣은 덱</span>
+              <span data-lang="en">A 5-tank variation that swaps Stetmann for Lucius.</span>
+              <span data-lang="pt">Variação de 5 tanques trocando Stetmann por Lucius.</span>
+            </li>
+            <li>
+              <span data-lang="ko">위 캡처와 같이 비슷한 투력의 비행기 중심의 덱은 상성상 이기기 힘드나 루시우스의 마법딜 감소 스킬로 인해 앞 킴벌리의 탱킹과 딜링이 동시에 가능해 승리한 것을 볼 수 있다.</span>
+              <span data-lang="en">Aircraft-heavy squads at similar power usually counter tanks, but Lucius's magic damage reduction lets front Kimberly tank and deal damage to win.</span>
+              <span data-lang="pt">Esquadrões focados em Aeronave costumam ter vantagem, mas a redução de dano mágico de Lucius permite que Kimberly na frente tancque e vença.</span>
+            </li>
+            <li>
+              <span data-lang="ko">충분한 장비와 스킬레벨이 갖춰진 경우 추천한다.</span>
+              <span data-lang="en">Recommended once you have solid gear and skill levels.</span>
+              <span data-lang="pt">Recomendado quando você já tiver bons equipamentos e níveis de habilidade.</span>
+            </li>
+            <li>
+              <span data-lang="ko">단점 : 물리 딜러인 스위프트 중심의 미사일덱에는 다소 약해질 수 있다.</span>
+              <span data-lang="en">Con: Can be vulnerable to Missile squads centered on physical DPS like Swift.</span>
+              <span data-lang="pt">Ponto fraco: pode sofrer contra esquadrões de Míssil focados em dano físico como Swift.</span>
+            </li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>스칼렛 아담</strong>
+            <strong>
+              <span data-lang="ko">스칼렛 아담</span>
+              <span data-lang="en">Scarlett &amp; Adam</span>
+              <span data-lang="pt">Scarlett e Adam</span>
+            </strong>
           </p>
           <img src="img/scarlett_1.png" alt="">
           <img src="img/scarlett_2.png" alt="">
           <img src="img/scarlett_3.png" alt="">
           <img src="img/scarlett.png" alt="">
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
-            <li>SSR유닛인 스칼렛 UR 승급 후 아담과 함께 구성한 탱크덱</li>
-            <li>스칼렛이 UR로 승급하면서 스킬구성이 바뀌어 가능한 덱이다.</li>
-            <li>스킬 구성을 살펴보면, 제일 먼저 패시브스킬이 눈에 들어온다. 괴랄한 물리딜 계수와 그에 반해 굉장히 느린 공격속도.</li>
-            <li>그리고 액티브와 패시브 스킬의 경우 인접 아군을 보호해준다.</li>
-            <li>앞라인으로 최고의 효율을 갖고 있으며, 유일한 단점인 공격속도따위 아담의 반격을 통해 괴랄한 데미지를 뽑을 수 있다.</li>
-            <li>결론적으로 앞 킴벌리의 마법딜과 스칼렛의 괴랄한 물리딜이 맞을 때마다 들어가고, 스칼렛이 인접 유닛에게 보호막을 주고, 머피가 전방 유닛을 보호하고, 마셜이 뒷라인을 저격하는 미친 성능의 덱이 나온다.</li>
-            <li>단점 : 없는 것 같은데...?</li>
+            <li>
+              <span data-lang="ko">SSR유닛인 스칼렛 UR 승급 후 아담과 함께 구성한 탱크덱</span>
+              <span data-lang="en">Tank lineup pairing Scarlett (upgraded from SSR to UR) with Adam.</span>
+              <span data-lang="pt">Formação de Tanque combinando Scarlett (promovida de SSR para UR) com Adam.</span>
+            </li>
+            <li>
+              <span data-lang="ko">스칼렛이 UR로 승급하면서 스킬구성이 바뀌어 가능한 덱이다.</span>
+              <span data-lang="en">Made possible by Scarlett's updated skill kit after promoting to UR.</span>
+              <span data-lang="pt">Possível graças às habilidades reformuladas de Scarlett após a promoção para UR.</span>
+            </li>
+            <li>
+              <span data-lang="ko">스킬 구성을 살펴보면, 제일 먼저 패시브스킬이 눈에 들어온다. 괴랄한 물리딜 계수와 그에 반해 굉장히 느린 공격속도.</span>
+              <span data-lang="en">Her passive stands out right away with massive physical damage scaling offset by very slow attack speed.</span>
+              <span data-lang="pt">A passiva chama atenção pelo alto multiplicador de dano físico em troca de velocidade de ataque bem lenta.</span>
+            </li>
+            <li>
+              <span data-lang="ko">그리고 액티브와 패시브 스킬의 경우 인접 아군을 보호해준다.</span>
+              <span data-lang="en">Her active and passive skills also protect adjacent allies.</span>
+              <span data-lang="pt">Suas habilidades ativa e passiva também protegem aliados adjacentes.</span>
+            </li>
+            <li>
+              <span data-lang="ko">앞라인으로 최고의 효율을 갖고 있으며, 유일한 단점인 공격속도따위 아담의 반격을 통해 괴랄한 데미지를 뽑을 수 있다.</span>
+              <span data-lang="en">She excels on the front line, and Adam's counterattacks help turn her slow attack speed into heavy damage.</span>
+              <span data-lang="pt">Ela rende muito na linha de frente, e os contra-ataques de Adam compensam a lentidão gerando alto dano.</span>
+            </li>
+            <li>
+              <span data-lang="ko">결론적으로 앞 킴벌리의 마법딜과 스칼렛의 괴랄한 물리딜이 맞을 때마다 들어가고, 스칼렛이 인접 유닛에게 보호막을 주고, 머피가 전방 유닛을 보호하고, 마셜이 뒷라인을 저격하는 미친 성능의 덱이 나온다.</span>
+              <span data-lang="en">Overall, you get front Kimberly's magic damage plus Scarlett's heavy physical hits when struck, shields for adjacent allies, Murphy protecting the front, and Marshall sniping the backline.</span>
+              <span data-lang="pt">No geral, une-se o dano mágico de Kimberly na frente, o dano físico pesado de Scarlett ao apanhar, escudos aos vizinhos, Murphy protegendo a frente e Marshall mirando atrás.</span>
+            </li>
+            <li>
+              <span data-lang="ko">단점 : 없는 것 같은데...?</span>
+              <span data-lang="en">Con: Hard to spot any major downsides...</span>
+              <span data-lang="pt">Ponto fraco: quase nenhum...</span>
+            </li>
           </ul>
         </div>
 
         <div class="guide-card"
           style="background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">비행기</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">비행기</span>
+            <span data-lang="en">Aircraft</span>
+            <span data-lang="pt">Aeronave</span>
+          </h3>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>기본 배치</strong>
+            <strong>
+              <span data-lang="ko">기본 배치</span>
+              <span data-lang="en">Standard Lineup</span>
+              <span data-lang="pt">Formação Padrão</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
             <li></li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>4비1머</strong>
+            <strong>
+              <span data-lang="ko">4비1머</span>
+              <span data-lang="en">4 Aircraft 1 Murphy</span>
+              <span data-lang="pt">4 Aeronave 1 Murphy</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
             <li></li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>앞디바</strong>
+            <strong>
+              <span data-lang="ko">앞디바</span>
+              <span data-lang="en">Front DVA</span>
+              <span data-lang="pt">DVA na Frente</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
             <li></li>
@@ -1172,16 +2435,28 @@
         <br>
         <div class="guide-card"
           style="background: #f7fcff; padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
-          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">미사일</h3>
+          <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.1rem;">
+            <span data-lang="ko">미사일</span>
+            <span data-lang="en">Missile</span>
+            <span data-lang="pt">Míssil</span>
+          </h3>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>기본 배치</strong>
+            <strong>
+              <span data-lang="ko">기본 배치</span>
+              <span data-lang="en">Standard Lineup</span>
+              <span data-lang="pt">Formação Padrão</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
             <li></li>
           </ul>
           <br>
           <p style="margin-bottom: 10px; line-height: 1.6; font-size: 0.95rem;">
-            <strong>앞스위프트</strong>
+            <strong>
+              <span data-lang="ko">앞스위프트</span>
+              <span data-lang="en">Front Swift</span>
+              <span data-lang="pt">Swift na Frente</span>
+            </strong>
           </p>
           <ul style="padding-left: 20px; line-height: 1.8; font-size: 0.95rem;">
             <li></li>
