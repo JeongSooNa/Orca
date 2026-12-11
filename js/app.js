@@ -592,3 +592,45 @@ document.addEventListener('DOMContentLoaded', () => {
 
     initMap();
 });
+
+// 실시간 서버시간(UTC) & 언어별 현지시간 시계
+(() => {
+  const utcEl = document.getElementById('clock-utc');
+  const localEl = document.getElementById('clock-local');
+  const langSelect = document.getElementById('lang-select');
+  if (!utcEl || !localEl) return;
+
+  const zoneConfig = {
+    ko: { locale: 'ko-KR', timeZone: 'Asia/Seoul' },
+    en: { locale: 'en-US', timeZone: 'America/New_York' },
+    pt: { locale: 'pt-BR', timeZone: 'America/Sao_Paulo' },
+    id: { locale: 'id-ID', timeZone: 'Asia/Jakarta' }
+  };
+
+  function formatZoneTime(date, timeZone, locale) {
+    return new Intl.DateTimeFormat(locale, {
+      timeZone,
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      hour12: false
+    }).format(date);
+  }
+
+  function updateClocks() {
+    const now = new Date();
+    const lang = (langSelect && langSelect.value) || 'ko';
+    const { locale, timeZone } = zoneConfig[lang] || zoneConfig.ko;
+
+    utcEl.textContent = formatZoneTime(now, 'UTC', locale);
+    localEl.textContent = formatZoneTime(now, timeZone, locale);
+  }
+
+  updateClocks();
+  setInterval(updateClocks, 1000);
+  if (langSelect) {
+    langSelect.addEventListener('change', updateClocks);
+  }
+})();

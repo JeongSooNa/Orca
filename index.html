@@ -18,6 +18,24 @@
       </div>
 
       <div class="lang-switcher">
+        <!-- 언어 드롭다운 위 실시간 시계 -->
+        <div class="world-clock" aria-live="polite">
+          <div class="clock-row">
+            <span class="clock-label" data-lang="ko">서버시간 (UTC)</span>
+            <span class="clock-label" data-lang="en">Server (UTC)</span>
+            <span class="clock-label" data-lang="pt">Servidor (UTC)</span>
+            <span class="clock-label" data-lang="id">Server (UTC)</span>
+            <span id="clock-utc" class="clock-time">--:--:--</span>
+          </div>
+          <div class="clock-row">
+            <span class="clock-label" data-lang="ko">한국시간 (KST)</span>
+            <span class="clock-label" data-lang="en">US Time (ET)</span>
+            <span class="clock-label" data-lang="pt">Brasil (BRT)</span>
+            <span class="clock-label" data-lang="id">Waktu ID (WIB)</span>
+            <span id="clock-local" class="clock-time">--:--:--</span>
+          </div>
+        </div>
+
         <select id="lang-select" class="lang-select" aria-label="Language">
           <option value="ko">🇰🇷 한국어</option>
           <option value="en">🇺🇸 English</option>
