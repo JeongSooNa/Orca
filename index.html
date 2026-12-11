@@ -11,7 +11,12 @@
 <body>
   <div class="container">
     <!-- 헤더 영역 -->
-    <header class="app-header">
+    <header class="app-header" style="position: relative;">
+      <!-- 화면 좌상단 방문자 배지 -->
+      <div style="position: absolute; top: 12px; left: 12px; z-index: 10;">
+        <img src="https://hits.sh/jeongsoona.github.io/Orca.svg?label=Visitors&color=3498db&labelColor=555555" alt="Visitors" />
+      </div>
+
       <div class="lang-switcher">
         <select id="lang-select" class="lang-select" aria-label="Language">
           <option value="ko">🇰🇷 한국어</option>
@@ -378,9 +383,9 @@
             É proibido coletar ou compartilhar tesouros e drones durante o evento.
           </span>
           <span data-lang="id">
-            Acara dimulai pukul 11:00 waktu server (22:00 KST).<br>
-            Selama acara berlangsung, rally selain rally Marsekal dilarang.<br>
-            Dilarang menggali atau membagikan harta karun dan drone selama acara berlangsung.
+            Acara MG dimulai pukul 11:00 waktu server (22:00 KST).<br>
+            Selama MG berlangsung, rally selain rally Marsekal dilarang.<br>
+            Dilarang menggali atau membagikan harta karun dan drone selama MG berlangsung.
           </span>
           <br><br>
           <strong>
@@ -563,10 +568,12 @@
             </li>
             <li>
               <strong>
-              <span data-lang="ko">구매 열차 운행을 원할 시 R4에게 미리 문의주시기 바랍니다</span>
-              <span data-lang="en">If you wish to run a paid/purchased train, please inquire with an R4 in advance.</span>
-              <span data-lang="pt">Caso queira operar um trem pago/comprado, consulte um R4 com antecedência.</span>
-              <span data-lang="id">Jika ingin menjalankan kereta berbayar/pembelian, silakan hubungi R4 terlebih dahulu.</span>
+                <span data-lang="ko">구매 열차 운행을 원할 시 R4에게 미리 문의주시기 바랍니다</span>
+                <span data-lang="en">If you wish to run a paid/purchased train, please inquire with an R4 in
+                  advance.</span>
+                <span data-lang="pt">Caso queira operar um trem pago/comprado, consulte um R4 com antecedência.</span>
+                <span data-lang="id">Jika ingin menjalankan kereta berbayar/pembelian, silakan hubungi R4 terlebih
+                  dahulu.</span>
               </strong>
             </li>
           </ul>
