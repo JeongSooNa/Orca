@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const STORAGE_KEY = 'orca_lang';
 
     function applyLanguage(lang) {
-        const validLang = ['ko', 'en', 'pt'].includes(lang) ? lang : 'ko';
+        const validLang = ['ko', 'en', 'pt', 'id'].includes(lang) ? lang : 'ko';
         document.documentElement.lang = validLang;
         document.body.setAttribute('data-current-lang', validLang);
         if (langSelect) {

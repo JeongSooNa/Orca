@@ -562,7 +562,8 @@ body {
 /* 선택되지 않은 data-lang 요소 숨김 (data-lang 없는 항목은 그대로 표시) */
 body[data-current-lang="ko"] [data-lang]:not([data-lang="ko"]),
 body[data-current-lang="en"] [data-lang]:not([data-lang="en"]),
-body[data-current-lang="pt"] [data-lang]:not([data-lang="pt"]) {
+body[data-current-lang="pt"] [data-lang]:not([data-lang="pt"]),
+body[data-current-lang="id"] [data-lang]:not([data-lang="id"]) {
     display: none !important;
 }
 
